@@ -26,6 +26,40 @@ export interface LaunchContext {
   cfg: HqConfig;
   /** Where Local-mode keys come from: the environment YACC was started from. */
   hostEnv: NodeJS.ProcessEnv;
+  /** `sbx version` on this machine, e.g. "0.55.0" (Sandbox mode). Unknown: the newest behaviour. */
+  sbxVersion?: string | null;
+}
+
+/**
+ * Docker Sandboxes retired its built-in `gemini` agent in 0.52 (`sbx run gemini` now only prints a
+ * retirement notice). Since then Gemini CLI runs from Docker's published kit, which `sbx run` takes
+ * in the agent's place. Existing Gemini sandboxes keep re-attaching either way.
+ */
+export const GEMINI_SBX_KIT = "docker.io/sbx/gemini-kit:latest";
+const GEMINI_RETIRED_IN: [number, number, number] = [0, 52, 0];
+
+/** The agent to pass to `sbx run` for Gemini CLI on this sbx. Unknown version: the kit. */
+export function geminiSbxAgent(sbxVersion: string | null | undefined): string {
+  return /\d+\.\d+\.\d+/.test(sbxVersion ?? "") && !claudeAtLeast(sbxVersion, GEMINI_RETIRED_IN) ? "gemini" : GEMINI_SBX_KIT;
+}
+
+/**
+ * Whether two `sbx run` agents are the same program: a built-in name ("gemini", "claude") and a kit
+ * reference to it ("docker.io/sbx/gemini-kit:latest", "docker.io/sbx/claude:0.172.0") are. `sbx ls`
+ * may report either, depending on the sbx version and how the sandbox was made.
+ */
+export function sameSbxAgent(a: string, b: string): boolean {
+  const base = (s: string) =>
+    s
+      .trim()
+      .toLowerCase()
+      .replace(/@sha256:[0-9a-f]+$/, "")
+      .replace(/:[\w.-]+$/, "")
+      .split("/")
+      .pop()!
+      .replace(/^sbx-kit-/, "")
+      .replace(/-kit$/, "");
+  return base(a) === base(b);
 }
 
 /** What the role file needs, plus what HQ knows about the program on this machine. */
@@ -238,7 +272,7 @@ const gemini: CliAdapter = {
   launch(agent, ctx) {
     const model = modelFor(agent);
     const env = localKeys(agent, ctx);
-    return { sbxAgent: "gemini", args: model ? ["--model", model] : [], ...(Object.keys(env).length ? { env } : {}) };
+    return { sbxAgent: agent.mode === "sandbox" ? geminiSbxAgent(ctx.sbxVersion) : "gemini", args: model ? ["--model", model] : [], ...(Object.keys(env).length ? { env } : {}) };
   },
 };
 

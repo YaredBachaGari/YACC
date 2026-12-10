@@ -191,6 +191,8 @@ Each agent runs on one model, in the program made for it:
 | Gemini | Gemini CLI | An API key from Google AI Studio, or Sign in with Google (Local mode only) | `sbx secret set google` |
 | DeepSeek | Claude Code, pointed at DeepSeek's API | API key only | YACC adds DeepSeek to Docker Sandboxes' model providers, then `sbx secret set deepseek` |
 
+Gemini in a sandbox: Docker Sandboxes 0.52 retired its built-in `gemini` agent, so on sbx 0.52 and later YACC starts Gemini agents from Docker's Gemini CLI kit (`docker.io/sbx/gemini-kit:latest`). It uses the same `google` key; sbx may ask once, in the agent's terminal, before sharing it with the kit. Sandboxes made before the change keep working. Google is replacing Gemini CLI with Antigravity, and Docker will stop rebuilding the kit when its deprecation window ends.
+
 **Settings → Models** sets how YACC signs in to each provider, and shows what each still needs, with a **Run in terminal** button where YACC can do it for you. The Setup checklist shows the same steps, only for the models your team uses.
 
 - **Keys never go in `config.yml`.** For sandboxes they live in Docker's secret store, and its proxy adds them to requests, so a key never enters a sandbox. In Local mode, the program reads the key from the environment YACC was started from (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_API_KEY`, `DEEPSEEK_API_KEY`, `PERPLEXITY_API_KEY`). Set it in your shell profile, then restart YACC. YACC passes it to that agent's session through an owner-only file, never on the command line.
