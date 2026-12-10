@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.3
+
+- **Gemini in sandboxes on sbx 0.52+, again.** 0.12.1 put the kit in the agent's place (`sbx run docker.io/sbx/gemini-kit:latest`), and sbx 0.53 still answered with its "gemini is retired" notice. YACC now uses the usage Docker documents for the kit, `sbx run --kit docker.io/sbx/gemini-kit:latest gemini`. If sbx refuses one way with that notice, YACC tries the next one, once each, and Activity shows the exact `sbx run` command for each try.
+
 ## 0.12.2
 
 - **Gemini in sandboxes, whatever `sbx version` says.** If a Gemini sandbox stops with sbx's "gemini is retired" notice, YACC switches to Docker's Gemini CLI kit and starts the agent again by itself. Activity also says when the built-in agent is used, and which sbx version YACC read.
