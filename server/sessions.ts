@@ -12,7 +12,7 @@ import { resolve, sep } from "node:path";
 import { CLI_LABEL, HOST_TERMINAL, type AgentCli, type SetupCheckId, type WorkspaceInfo } from "../src/data/types";
 import { DEEPSEEK_SBX_PROVIDER, PROVIDERS, describePick, detectLimit, fallbackFor, providerOf, requiredChecks, routeFor, runtimeOf, unsupportedReason, withModel } from "../src/data/models";
 import type { AgentConfig, ModelChoiceInUse, ModelPick, ProviderId, Task } from "../src/data/types";
-import { adapters, localBinary } from "./adapters";
+import { adapters, GEMINI_SBX_KIT, localBinary, sameSbxAgent } from "./adapters";
 import type { Hub } from "./hub";
 import { sessionBackend, type LaunchSpec, type TermHandle } from "./backends";
 import { resolveCommand } from "./backends/pty";
@@ -21,7 +21,7 @@ import { sandboxList } from "./lib/json";
 import { run } from "./lib/exec";
 import { log } from "./lib/log";
 import { projectHome, sessionName } from "./paths";
-import { POLICY_NOT_INITIALIZED, policyVerdict, runSetupChecks } from "./setup";
+import { POLICY_NOT_INITIALIZED, policyVerdict, runSetupChecks, sbxVersion } from "./setup";
 import { ensureWorkspace, workspaceFor } from "./workspace";
 
 const TERM_ENV = { ...process.env, TERM: "xterm-256color", COLORTERM: "truecolor" } as Record<string, string>;
@@ -163,7 +163,7 @@ export class Sessions {
         if (skills.error) hub.activity("session", id, `${agent.name}: some agent skills didn't install (${skills.error.slice(0, 120)}). Starting anyway.`);
       }
       if (!(await this.backend.exists(name))) {
-        const launch = adapter.launch(agent, { cfg: hub.snap.config, hostEnv: process.env });
+        const launch = adapter.launch(agent, { cfg: hub.snap.config, hostEnv: process.env, sbxVersion: agent.mode === "sandbox" ? await sbxVersion() : null });
         const envFile = this.envFileFor(id);
         // Local mode: the agent gets the env file's variables (tmux only: there's no shell to load them into otherwise).
         let spec: LaunchSpec = { file: localBinary(agent.cli), args: launch.args, envFile, ...(launch.env ? { env: launch.env } : {}) };
@@ -179,7 +179,7 @@ export class Sessions {
           // A sandbox is made for one agent program. One made for another (the model changed) is recreated;
           // the agent's folder is on your machine, so its work stays.
           const kit = await this.sandboxAgent(name);
-          if (kit && kit !== launch.sbxAgent) {
+          if (kit && !sameSbxAgent(kit, launch.sbxAgent)) {
             hub.setSession(id, { detail: `Recreating the sandbox for ${CLI_LABEL[agent.cli]}…` });
             const rm = await run("sbx", ["rm", "-f", name], { timeoutMs: 60_000 });
             if (rm.ok) {
@@ -192,6 +192,8 @@ export class Sessions {
           const env = [...(envFile ? ["--env-file", envFile] : []), "-e", `BROWSER=${SANDBOX_BROWSER}`];
           const args = launch.args.length ? ["--", ...launch.args] : [];
           spec = { file: "sbx", args: ["run", "--name", name, ...size, ...env, ...(launch.sbxArgs ?? []), launch.sbxAgent, dir, ...args], envFile: null };
+          if (launch.sbxAgent === GEMINI_SBX_KIT && isNew)
+            hub.activity("session", id, `${agent.name}: this sbx no longer has Gemini built in, so the sandbox uses Docker's Gemini CLI kit (${GEMINI_SBX_KIT}). If sbx asks to share your Google key with it, answer in ${agent.name}'s terminal.`);
         }
         await this.backend.create(name, dir, spec, { cols: 200, rows: 50 });
       }

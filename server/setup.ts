@@ -39,6 +39,17 @@ async function checkOs(): Promise<Check> {
   return { ...base, status: "warning", detail: `${id ?? "Linux"} ${ver || ""} — Docker documents Ubuntu 24.04+ with KVM.` };
 }
 
+let sbxVersionCache: { at: number; version: string | null } | null = null;
+
+/** `sbx version` as "0.55.0", or null when sbx isn't there or says something else. Cached for a minute. */
+export async function sbxVersion(): Promise<string | null> {
+  if (sbxVersionCache && Date.now() - sbxVersionCache.at < 60_000) return sbxVersionCache.version;
+  const v = await run("sbx", ["version"], { timeoutMs: 8000 });
+  const version = v.ok ? (/(\d+\.\d+\.\d+)/.exec(`${v.stdout}\n${v.stderr}`)?.[1] ?? null) : null;
+  sbxVersionCache = { at: Date.now(), version };
+  return version;
+}
+
 async function checkSbx(brew: boolean): Promise<Check> {
   const base = { id: "sbx" as const, label: "Docker Sandboxes (sbx)", neededFor: "sandbox" as const };
   const v = await run("sbx", ["version"], { timeoutMs: 8000 });

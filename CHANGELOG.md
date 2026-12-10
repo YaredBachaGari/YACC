@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.1
+
+- **Gemini agents start in sandboxes again.** Docker Sandboxes 0.52 retired its built-in `gemini` agent, so `sbx run gemini` only printed a retirement notice. On sbx 0.52 and later, YACC now starts Gemini agents from Docker's Gemini CLI kit (`docker.io/sbx/gemini-kit:latest`), with the same `google` key. Older sbx versions still use the built-in agent.
+- A sandbox is no longer recreated when sbx reports its program as a kit reference (`docker.io/sbx/claude:…`) instead of a built-in name.
+
 ## 0.12.0
 
 The first release on npm: `npx yacc-hq`.

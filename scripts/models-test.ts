@@ -8,7 +8,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { adapters, codexConfig, GEMINI_EVENTS, GEMINI_SETTINGS, geminiSettings, localBinary } from "../server/adapters";
+import { adapters, codexConfig, GEMINI_EVENTS, GEMINI_SBX_KIT, GEMINI_SETTINGS, geminiSettings, localBinary, sameSbxAgent } from "../server/adapters";
 import { MCP_CONFIG, ROLE_FILE, roleMd } from "../server/agentFiles";
 import { envLines, sessionEnvFile, shellCommand } from "../server/backends/tmux";
 import { makeCommands } from "../server/commands";
@@ -118,7 +118,12 @@ ok("model: an agent's own wins", modelFor({ cli: "deepseek", model: "deepseek-v4
   ok("codex: model flag", l.sbxAgent === "codex" && l.args.join(" ") === "-m gpt-5.5");
 
   l = launch("gemini", "sandbox", "pro");
-  ok("gemini: sbx agent and model flag", l.sbxAgent === "gemini" && l.args.join(" ") === "--model pro" && !l.env);
+  ok("gemini: sbx agent (Docker's kit when the version is unknown) and model flag", l.sbxAgent === GEMINI_SBX_KIT && l.args.join(" ") === "--model pro" && !l.env);
+  const onSbx = (v: string | null) => adapters.gemini.launch(Object.assign(ada, { cli: "gemini", mode: "sandbox", model: "" }), { cfg, hostEnv: {}, sbxVersion: v }).sbxAgent;
+  ok("gemini: built in before sbx 0.52, the kit from 0.52 on", onSbx("0.51.3") === "gemini" && onSbx("0.52.0") === GEMINI_SBX_KIT && onSbx("v0.55.1") === GEMINI_SBX_KIT && onSbx("1.0.0") === GEMINI_SBX_KIT && onSbx(null) === GEMINI_SBX_KIT);
+  ok("gemini: Local mode runs the gemini program, whatever sbx says", adapters.gemini.launch(Object.assign(ada, { cli: "gemini", mode: "local", model: "" }), { cfg, hostEnv: {}, sbxVersion: "0.55.0" }).sbxAgent === "gemini");
+  ok("sbx agents: a built-in name and its kit are the same program", sameSbxAgent("gemini", GEMINI_SBX_KIT) && sameSbxAgent("claude", "docker.io/sbx/claude:0.172.0") && sameSbxAgent("docker.io/sbx/codex@sha256:abc123", "codex") && sameSbxAgent("docker/sbx-kit-antigravity:latest", "antigravity"));
+  ok("sbx agents: different programs aren't", !sameSbxAgent("gemini", "claude") && !sameSbxAgent(GEMINI_SBX_KIT, "docker.io/sbx/antigravity:latest") && !sameSbxAgent("codex", "claude"));
   ok("gemini: no model means Gemini's own Auto", launch("gemini", "sandbox").args.length === 0);
   l = launch("gemini", "local", "", { GEMINI_API_KEY: "g-key" });
   ok("gemini local with a key", l.env?.GEMINI_API_KEY === "g-key");
