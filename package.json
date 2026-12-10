@@ -1,6 +1,6 @@
 {
   "name": "yacc-hq",
-  "version": "0.12.1",
+  "version": "0.12.2",
   "description": "A command center for teams of AI agents: a lead plans, agents work in their own sandboxes, and you steer from a live office. Templates for software, content and research teams.",
   "license": "MIT",
   "type": "module",

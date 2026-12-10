@@ -12,7 +12,7 @@ import { resolve, sep } from "node:path";
 import { CLI_LABEL, HOST_TERMINAL, type AgentCli, type SetupCheckId, type WorkspaceInfo } from "../src/data/types";
 import { DEEPSEEK_SBX_PROVIDER, PROVIDERS, describePick, detectLimit, fallbackFor, providerOf, requiredChecks, routeFor, runtimeOf, unsupportedReason, withModel } from "../src/data/models";
 import type { AgentConfig, ModelChoiceInUse, ModelPick, ProviderId, Task } from "../src/data/types";
-import { adapters, GEMINI_SBX_KIT, localBinary, sameSbxAgent } from "./adapters";
+import { adapters, GEMINI_RETIRED_NOTICE, GEMINI_SBX_KIT, localBinary, noteGeminiRetired, sameSbxAgent } from "./adapters";
 import type { Hub } from "./hub";
 import { sessionBackend, type LaunchSpec, type TermHandle } from "./backends";
 import { resolveCommand } from "./backends/pty";
@@ -163,7 +163,10 @@ export class Sessions {
         if (skills.error) hub.activity("session", id, `${agent.name}: some agent skills didn't install (${skills.error.slice(0, 120)}). Starting anyway.`);
       }
       if (!(await this.backend.exists(name))) {
-        const launch = adapter.launch(agent, { cfg: hub.snap.config, hostEnv: process.env, sbxVersion: agent.mode === "sandbox" ? await sbxVersion() : null });
+        const sbxVer = agent.mode === "sandbox" ? await sbxVersion() : null;
+        const launch = adapter.launch(agent, { cfg: hub.snap.config, hostEnv: process.env, sbxVersion: sbxVer });
+        if (launch.sbxAgent === "gemini" && agent.mode === "sandbox")
+          hub.activity("session", id, `${agent.name}: using sbx's built-in Gemini agent (sbx ${sbxVer ?? "version unknown"}).`);
         const envFile = this.envFileFor(id);
         // Local mode: the agent gets the env file's variables (tmux only: there's no shell to load them into otherwise).
         let spec: LaunchSpec = { file: localBinary(agent.cli), args: launch.args, envFile, ...(launch.env ? { env: launch.env } : {}) };
@@ -629,6 +632,12 @@ export class Sessions {
             this.onSessionDown(agent.id);
             this.hub.setSession(agent.id, { state: "failed", detail });
             this.hub.setStatus(agent.id, { state: "idle", note: "Session ended" });
+            // sbx retired its built-in Gemini agent, though its version didn't say so: start again from Docker's kit, once.
+            if (agent.cli === "gemini" && agent.mode === "sandbox" && GEMINI_RETIRED_NOTICE.test(detail.replace(/\s+/g, " ")) && noteGeminiRetired()) {
+              this.hub.activity("session", agent.id, `sbx says its built-in Gemini agent is retired. Starting ${agent.name} again with Docker's Gemini CLI kit (${GEMINI_SBX_KIT}).`);
+              setTimeout(() => void this.start(agent.id), 500);
+              continue;
+            }
             this.hub.activity("session", agent.id, `${agent.name}'s session ended`);
             continue;
           }
