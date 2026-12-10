@@ -18,6 +18,8 @@ export interface Launch {
   args: string[]; // the program's own arguments (not shell-quoted)
   /** `sbx run` flags before the agent name (e.g. a model provider). Sandbox mode only. */
   sbxArgs?: string[];
+  /** Gemini in a sandbox: how sbx is asked for it (see geminiSbxForm). */
+  geminiForm?: GeminiSbxForm;
   /** Variables for the session. Local mode only: in a sandbox, sbx's proxy holds the keys. */
   env?: Record<string, string>;
 }
@@ -32,32 +34,56 @@ export interface LaunchContext {
 
 /**
  * Docker Sandboxes retired its built-in `gemini` agent in 0.52 (`sbx run gemini` now only prints a
- * retirement notice). Since then Gemini CLI runs from Docker's published kit, which `sbx run` takes
- * in the agent's place. Existing Gemini sandboxes keep re-attaching either way.
+ * retirement notice). Gemini CLI now comes from Docker's published kit. Ways to ask sbx for it, in
+ * the order YACC tries them:
+ *   built-in   `sbx run gemini …`                    (sbx before 0.52)
+ *   kit-flag   `sbx run --kit <kit> gemini …`         (the usage on the kit's own page)
+ *   kit-agent  `sbx run <kit> …`                      (the form sbx's retirement notice suggests)
+ * The sbx version picks the first; when sbx refuses one with the notice, YACC moves to the next.
+ * Existing Gemini sandboxes keep re-attaching either way.
  */
 export const GEMINI_SBX_KIT = "docker.io/sbx/gemini-kit:latest";
 const GEMINI_RETIRED_IN: [number, number, number] = [0, 52, 0];
+export type GeminiSbxForm = "built-in" | "kit-flag" | "kit-agent";
+const GEMINI_FORMS: GeminiSbxForm[] = ["built-in", "kit-flag", "kit-agent"];
 
-/** What sbx prints for `sbx run gemini` once the built-in agent is retired. */
+/** What sbx prints for a Gemini form it no longer accepts. */
 export const GEMINI_RETIRED_NOTICE = /"?gemini"?\s+is\s+retired|no\s+longer\s+a\s+built-in\s+agent/i;
 
-/** Set when sbx said the built-in agent is retired, whatever its version seemed to be: the kit from then on. */
-let geminiRetiredSeen = false;
-export function noteGeminiRetired(): boolean {
-  const first = !geminiRetiredSeen;
-  geminiRetiredSeen = true;
-  return first;
-}
-/** Tests only. */
-export function resetGeminiRetired() {
-  geminiRetiredSeen = false;
+/** The first form still worth trying, raised each time sbx refuses one (for as long as HQ runs). */
+let geminiFloor = 0;
+
+/** How to ask this sbx for Gemini CLI. Unknown version: as if it's new. */
+export function geminiSbxForm(sbxVersion: string | null | undefined): GeminiSbxForm {
+  const byVersion = /\d+\.\d+\.\d+/.test(sbxVersion ?? "") && !claudeAtLeast(sbxVersion, GEMINI_RETIRED_IN) ? 0 : 1;
+  return GEMINI_FORMS[Math.max(byVersion, geminiFloor)];
 }
 
-/** The agent to pass to `sbx run` for Gemini CLI on this sbx. Unknown version: the kit. */
-export function geminiSbxAgent(sbxVersion: string | null | undefined): string {
-  if (geminiRetiredSeen) return GEMINI_SBX_KIT;
-  return /\d+\.\d+\.\d+/.test(sbxVersion ?? "") && !claudeAtLeast(sbxVersion, GEMINI_RETIRED_IN) ? "gemini" : GEMINI_SBX_KIT;
+/** sbx refused `form` with the retirement notice: the next form to try, or null when none is left. */
+export function geminiFormRefused(form: GeminiSbxForm): GeminiSbxForm | null {
+  const next = GEMINI_FORMS.indexOf(form) + 1;
+  if (next >= GEMINI_FORMS.length) return null;
+  geminiFloor = Math.max(geminiFloor, next);
+  return GEMINI_FORMS[geminiFloor];
 }
+
+/** Tests only. */
+export function resetGeminiForms() {
+  geminiFloor = 0;
+}
+
+/** The `sbx run` agent and flags for a form. */
+export function geminiSbxLaunch(form: GeminiSbxForm): { sbxAgent: string; sbxArgs?: string[] } {
+  if (form === "kit-flag") return { sbxAgent: "gemini", sbxArgs: ["--kit", GEMINI_SBX_KIT] };
+  if (form === "kit-agent") return { sbxAgent: GEMINI_SBX_KIT };
+  return { sbxAgent: "gemini" };
+}
+
+/** The `sbx run` command for a form, as you'd type it (for messages). */
+export const geminiSbxCommand = (form: GeminiSbxForm) => {
+  const l = geminiSbxLaunch(form);
+  return ["sbx run", ...(l.sbxArgs ?? []), l.sbxAgent].join(" ");
+};
 
 /**
  * Whether two `sbx run` agents are the same program: a built-in name ("gemini", "claude") and a kit
@@ -288,7 +314,10 @@ const gemini: CliAdapter = {
   launch(agent, ctx) {
     const model = modelFor(agent);
     const env = localKeys(agent, ctx);
-    return { sbxAgent: agent.mode === "sandbox" ? geminiSbxAgent(ctx.sbxVersion) : "gemini", args: model ? ["--model", model] : [], ...(Object.keys(env).length ? { env } : {}) };
+    const args = model ? ["--model", model] : [];
+    if (agent.mode !== "sandbox") return { sbxAgent: "gemini", args, ...(Object.keys(env).length ? { env } : {}) };
+    const form = geminiSbxForm(ctx.sbxVersion);
+    return { ...geminiSbxLaunch(form), geminiForm: form, args };
   },
 };
 
