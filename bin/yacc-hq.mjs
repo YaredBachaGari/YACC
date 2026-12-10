@@ -48,4 +48,47 @@ for (const name of ["--repo", "--port"]) {
   if (name === "--port" && !(/^\d+$/.test(value) && Number(value) >= 1024 && Number(value) <= 65535)) fail(`--port must be a number from 1024 to 65535 (got "${value}").`);
 }
 
+// Run from a clone (the npm package has no server/ folder): warn when the source is newer than
+// the build, since `git pull` changes the source but YACC runs the built files.
+{
+  const { existsSync, readdirSync, statSync } = await import("node:fs");
+  const { dirname, join } = await import("node:path");
+  const { fileURLToPath } = await import("node:url");
+  const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+  const built = join(root, "dist-server", "main.mjs");
+  if (existsSync(join(root, "server")) && existsSync(join(root, "src"))) {
+    if (!existsSync(built)) {
+      console.error(`YACC isn't built yet. In ${root}, run: pnpm install && pnpm build`);
+      process.exit(1);
+    }
+    let newest = 0;
+    let newestFile = "";
+    const walk = (dir, depth) => {
+      if (depth > 8) return;
+      for (const e of readdirSync(dir, { withFileTypes: true })) {
+        const p = join(dir, e.name);
+        if (e.isDirectory()) walk(p, depth + 1);
+        else if (/\.(ts|tsx|css)$/.test(e.name)) {
+          const t = statSync(p).mtimeMs;
+          if (t > newest) (newest = t), (newestFile = p);
+        }
+      }
+    };
+    try {
+      walk(join(root, "server"), 0);
+      walk(join(root, "src"), 0);
+    } catch {
+      newest = 0;
+    }
+    const builtAt = Math.min(statSync(built).mtimeMs, existsSync(join(root, "dist", "index.html")) ? statSync(join(root, "dist", "index.html")).mtimeMs : Infinity);
+    if (newest > builtAt + 1000) {
+      console.warn(`
+  ⚠  YACC's source changed after it was last built, so this run uses the old build.
+     Newest change: ${newestFile.slice(root.length + 1)}
+     Stop YACC and run, in ${root}:  pnpm install && pnpm build
+`);
+    }
+  }
+}
+
 await import("../dist-server/main.mjs");

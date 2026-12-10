@@ -38,8 +38,24 @@ export interface LaunchContext {
 export const GEMINI_SBX_KIT = "docker.io/sbx/gemini-kit:latest";
 const GEMINI_RETIRED_IN: [number, number, number] = [0, 52, 0];
 
+/** What sbx prints for `sbx run gemini` once the built-in agent is retired. */
+export const GEMINI_RETIRED_NOTICE = /"?gemini"?\s+is\s+retired|no\s+longer\s+a\s+built-in\s+agent/i;
+
+/** Set when sbx said the built-in agent is retired, whatever its version seemed to be: the kit from then on. */
+let geminiRetiredSeen = false;
+export function noteGeminiRetired(): boolean {
+  const first = !geminiRetiredSeen;
+  geminiRetiredSeen = true;
+  return first;
+}
+/** Tests only. */
+export function resetGeminiRetired() {
+  geminiRetiredSeen = false;
+}
+
 /** The agent to pass to `sbx run` for Gemini CLI on this sbx. Unknown version: the kit. */
 export function geminiSbxAgent(sbxVersion: string | null | undefined): string {
+  if (geminiRetiredSeen) return GEMINI_SBX_KIT;
   return /\d+\.\d+\.\d+/.test(sbxVersion ?? "") && !claudeAtLeast(sbxVersion, GEMINI_RETIRED_IN) ? "gemini" : GEMINI_SBX_KIT;
 }
 
