@@ -1,0 +1,408 @@
+[
+  {
+    "id": "W01",
+    "name": "Protect family time with a weekly schedule",
+    "category": "wellbeing",
+    "dimensions": [
+      "time-family",
+      "health",
+      "growth"
+    ],
+    "summary": "Block family, personal, and sleep time before using the remaining hours for a career transition.",
+    "strengths_used": [
+      "Critical thinking",
+      "Tracking patterns"
+    ],
+    "interests_served": [
+      "Personal time",
+      "Learning"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Variable work hours",
+        "mitigation": "Pick a primary family block and a backup block together each week."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 0,
+      "hours_per_week": 1,
+      "english_demand": "low",
+      "credential_needed": "None"
+    },
+    "phases": {
+      "0-3mo": [
+        "Record a typical week, including errands, commuting, and unpaid work.",
+        "Agree on two family blocks and one personal block."
+      ],
+      "3-12mo": [
+        "Review cancellations weekly and reduce optional commitments when the backup block gets used."
+      ],
+      "1-3yr": [
+        "Compare job offers by shift reliability, commute, and effective hourly pay."
+      ],
+      "3-5yr": [
+        "Set client response windows and keep family blocks on the calendar when self-employed."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$0–$0",
+      "36mo": "$0–$0",
+      "basis": "Estimated incremental earnings are zero. Hours reclaimed are a scheduling benefit."
+    },
+    "risk": {
+      "political": 0,
+      "intellectual": 2,
+      "financial": 1,
+      "physical": 0,
+      "social": 3,
+      "emotional": 3
+    },
+    "goal_fit": {
+      "financial_independence": 4,
+      "impact": 4,
+      "family_time": 10,
+      "health": 8
+    },
+    "time_to_stability_months": 2,
+    "failure_modes": [
+      "Overtime cancels primary and backup slots",
+      "Calendar review becomes another chore"
+    ],
+    "fallback": "Keep one recurring family ritual and one backup slot, then rebuild a larger schedule after the shift pattern settles.",
+    "first_3_actions_this_week": [
+      "Log yesterday’s paid and unpaid hours.",
+      "Agree on two family blocks.",
+      "Put one backup block on the calendar."
+    ],
+    "combines_well_with": [
+      "C08",
+      "C10",
+      "W02"
+    ]
+  },
+  {
+    "id": "W02",
+    "name": "Build a low-cost movement and sleep routine",
+    "category": "wellbeing",
+    "dimensions": [
+      "health",
+      "time-family",
+      "growth"
+    ],
+    "summary": "Make activity and sleep regular enough to support work, learning, and family life during the transition.",
+    "strengths_used": [
+      "Habit tracking",
+      "Independent learning"
+    ],
+    "interests_served": [
+      "Long-term health",
+      "Time outside"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Fatigue and limited capital",
+        "mitigation": "Start with short walks and simple home movement using equipment already available."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 60,
+      "hours_per_week": 2,
+      "english_demand": "low",
+      "credential_needed": "None"
+    },
+    "phases": {
+      "0-3mo": [
+        "Pick a realistic bedtime window and start with short walks or other comfortable movement."
+      ],
+      "3-12mo": [
+        "Add time gradually as recovery allows and build family walks into the schedule when everyone wants them."
+      ],
+      "1-3yr": [
+        "Maintain a flexible routine through job changes, with minimum activity blocks during deadline weeks."
+      ],
+      "3-5yr": [
+        "Choose work and client hours that allow recurring activity and recovery."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$0–$0",
+      "36mo": "$0–$0",
+      "basis": "Estimated incremental earnings are zero. This path aims for a sustainable activity and sleep routine."
+    },
+    "risk": {
+      "political": 0,
+      "intellectual": 2,
+      "financial": 1,
+      "physical": 3,
+      "social": 1,
+      "emotional": 2
+    },
+    "goal_fit": {
+      "financial_independence": 3,
+      "impact": 3,
+      "family_time": 8,
+      "health": 10
+    },
+    "time_to_stability_months": 3,
+    "failure_modes": [
+      "Shift changes disrupt sleep",
+      "An overly ambitious routine is hard to sustain",
+      "Pain interrupts activity"
+    ],
+    "fallback": "Return to shorter comfortable activities and seek medical guidance if symptoms or limitations persist.",
+    "first_3_actions_this_week": [
+      "Choose two 15-minute movement blocks.",
+      "Pick a repeatable sleep window.",
+      "Set one reminder for the weekly review."
+    ],
+    "combines_well_with": [
+      "W01",
+      "W03"
+    ]
+  },
+  {
+    "id": "W03",
+    "name": "Use a weekly resilience check and peer support",
+    "category": "wellbeing",
+    "dimensions": [
+      "health",
+      "time-family",
+      "growth"
+    ],
+    "summary": "Give Terry a regular way to surface stress, decide what is controllable, and ask for support before overload builds.",
+    "strengths_used": [
+      "Reflection",
+      "Critical thinking"
+    ],
+    "interests_served": [
+      "Deep conversation",
+      "Learning"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Feeling stuck under job and household pressure",
+        "mitigation": "Pair a brief private review with a recurring conversation with a trusted person."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 50,
+      "hours_per_week": 1,
+      "english_demand": "med",
+      "credential_needed": "None"
+    },
+    "phases": {
+      "0-3mo": [
+        "Choose a ten-minute weekly check for energy, stressors, and one next action.",
+        "Schedule a check-in with a trusted peer."
+      ],
+      "3-12mo": [
+        "Review repeated stressors and adjust workload or seek professional support if distress is persistent."
+      ],
+      "1-3yr": [
+        "Create an early signal for overload and review it before adding clients or changing shifts."
+      ],
+      "3-5yr": [
+        "Plan recovery after deadlines and keep time with supportive people when working independently."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$0–$0",
+      "36mo": "$0–$0",
+      "basis": "Estimated incremental earnings are zero. The time budget covers brief reflection and peer support."
+    },
+    "risk": {
+      "political": 0,
+      "intellectual": 3,
+      "financial": 1,
+      "physical": 0,
+      "social": 4,
+      "emotional": 5
+    },
+    "goal_fit": {
+      "financial_independence": 3,
+      "impact": 4,
+      "family_time": 8,
+      "health": 9
+    },
+    "time_to_stability_months": 3,
+    "failure_modes": [
+      "Check-ins turn into problem lists without next steps",
+      "Peer availability is inconsistent"
+    ],
+    "fallback": "Use a short private review and reach out through an employee assistance program or a local community health provider when appropriate.",
+    "first_3_actions_this_week": [
+      "Create a recurring ten-minute calendar slot.",
+      "Write one current stressor and a controllable next step.",
+      "Ask a trusted peer for a short check-in."
+    ],
+    "combines_well_with": [
+      "W01",
+      "W02",
+      "W05"
+    ]
+  },
+  {
+    "id": "W04",
+    "name": "Practice spoken English through technical work",
+    "category": "wellbeing",
+    "dimensions": [
+      "career",
+      "growth",
+      "impact"
+    ],
+    "summary": "Turn job tasks and interview preparation into short, repeated speaking practice tied to Terry’s technical vocabulary.",
+    "strengths_used": [
+      "Reading and learning",
+      "Engineering and app vocabulary"
+    ],
+    "interests_served": [
+      "Educating others",
+      "Technical communication"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Record short explanations, revise one point at a time, then practice with a patient partner."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 100,
+      "hours_per_week": 2,
+      "english_demand": "med",
+      "credential_needed": "None"
+    },
+    "phases": {
+      "0-3mo": [
+        "Record sixty-second handoffs using fictional examples and rehearse one simple interview story weekly."
+      ],
+      "3-12mo": [
+        "Practice clarifying questions and short meeting summaries with a peer or library conversation group."
+      ],
+      "1-3yr": [
+        "Take on bounded demos or handoffs and compare listener feedback with the written summary."
+      ],
+      "3-5yr": [
+        "Reuse clear explanations in client onboarding and teach technical topics with prepared examples."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$0–$0",
+      "36mo": "$0–$0",
+      "basis": "Estimated incremental earnings are zero. Career wage estimates belong to the paired occupation path."
+    },
+    "risk": {
+      "political": 0,
+      "intellectual": 4,
+      "financial": 1,
+      "physical": 0,
+      "social": 5,
+      "emotional": 4
+    },
+    "goal_fit": {
+      "financial_independence": 5,
+      "impact": 7,
+      "family_time": 6,
+      "health": 6
+    },
+    "time_to_stability_months": 4,
+    "failure_modes": [
+      "Practice gets postponed",
+      "Generic conversation does not transfer to technical interviews",
+      "Work examples expose private information"
+    ],
+    "fallback": "Use fictional work samples and two ten-minute weekly recordings until a practice partner is available.",
+    "first_3_actions_this_week": [
+      "Record a one-minute walkthrough of a fictional dashboard.",
+      "Listen for one unclear phrase and record again.",
+      "Schedule a short feedback exchange."
+    ],
+    "combines_well_with": [
+      "C01",
+      "C03",
+      "C09",
+      "C10"
+    ]
+  },
+  {
+    "id": "W05",
+    "name": "Reduce financial stress with a cash-flow floor",
+    "category": "wellbeing",
+    "dimensions": [
+      "financial",
+      "health",
+      "time-family"
+    ],
+    "summary": "Make required monthly cash visible so changes in work, debt payments, or business spending can be evaluated against the household floor.",
+    "strengths_used": [
+      "Spreadsheet analysis",
+      "Research"
+    ],
+    "interests_served": [
+      "Automation",
+      "Solving practical problems"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Little cash margin and high fixed expenses",
+        "mitigation": "Start with a rolling cash forecast and treat job changes or refinancing as scenarios with fees and downside."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 50,
+      "hours_per_week": 1,
+      "english_demand": "low",
+      "credential_needed": "None"
+    },
+    "phases": {
+      "0-3mo": [
+        "List required bills and dates, annual expenses, reserves, and dependable take-home pay.",
+        "Set a monthly floor for offers."
+      ],
+      "3-12mo": [
+        "Start a manageable cash buffer and compare debt options by total cost, payment changes, and break-even time before committing."
+      ],
+      "1-3yr": [
+        "Budget for insurance, taxes, repairs, and irregular income before cutting employment hours."
+      ],
+      "3-5yr": [
+        "Keep separate business and household cash forecasts and review both before owner withdrawals."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$0–$0",
+      "36mo": "$0–$0",
+      "basis": "Estimated incremental earnings are zero. Possible savings depend on actual bills, rates, fees, and eligibility."
+    },
+    "risk": {
+      "political": 0,
+      "intellectual": 5,
+      "financial": 3,
+      "physical": 0,
+      "social": 2,
+      "emotional": 4
+    },
+    "goal_fit": {
+      "financial_independence": 8,
+      "impact": 3,
+      "family_time": 7,
+      "health": 8
+    },
+    "time_to_stability_months": 3,
+    "failure_modes": [
+      "Irregular bills are omitted",
+      "A lower payment masks higher total interest",
+      "Savings targets require unsustainable hours"
+    ],
+    "fallback": "Start with a bill calendar and payment reminders. If a payment may be missed, contact the servicer early to ask about available options.",
+    "first_3_actions_this_week": [
+      "Pull one month of bills and pay records.",
+      "List the next three irregular costs.",
+      "Calculate the minimum monthly take-home cash required."
+    ],
+    "combines_well_with": [
+      "C08",
+      "C11",
+      "W01"
+    ]
+  }
+]
