@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "C01",
+    "name": "Civil or water engineering through FE and state licensure",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "impact",
+      "growth"
+    ],
+    "summary": "Turn Terry’s foreign engineering education and construction experience into a supervised U.S. engineering role, then build toward a water-focused practice.",
+    "strengths_used": [
+      "Engineering education",
+      "Construction experience",
+      "Independent study"
+    ],
+    "interests_served": [
+      "Water infrastructure",
+      "Solving large problems"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Limited time",
+        "mitigation": "Use short FE study blocks while applying to supervised jobs."
+      },
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Practice explaining one design decision and its assumptions in two minutes."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 2200,
+      "hours_per_week": 7,
+      "english_demand": "med",
+      "credential_needed": "State-specific. Ask the board whether it requires a credentials evaluation, how it handles FE and EI/EIT eligibility, and which experience qualifies for PE licensure."
+    },
+    "phases": {
+      "0-3mo": [
+        "Get the state board’s written guidance before paying for evaluation or exams.",
+        "Request transcripts and English translations as applicable."
+      ],
+      "3-12mo": [
+        "Prepare for the FE as eligible and apply for supervised design or engineering technician work in parallel."
+      ],
+      "1-3yr": [
+        "Log qualifying work with supervisor references and meet the state’s PE exam and experience requirements on its timetable."
+      ],
+      "3-5yr": [
+        "After securing the required licenses and firm permissions, test a small water design practice and set a workload cap."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$55,000–$80,000",
+      "36mo": "$72,000–$105,000",
+      "basis": "Estimated supervised technician or junior design pay at 12 months and civil designer or engineer pay at 36 months. BLS Civil Engineers is a career-level comparator. NCEES lists a $400 credentials evaluation fee where applicable. https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm https://ncees.org/ncees-services/credentials-evaluations/"
+    },
+    "risk": {
+      "political": 2,
+      "intellectual": 7,
+      "financial": 4,
+      "physical": 3,
+      "social": 5,
+      "emotional": 5
+    },
+    "goal_fit": {
+      "financial_independence": 8,
+      "impact": 9,
+      "family_time": 6,
+      "health": 7
+    },
+    "time_to_stability_months": 12,
+    "failure_modes": [
+      "Transcript delays or education deficiencies",
+      "Available job lacks qualifying supervision",
+      "Exam misses"
+    ],
+    "fallback": "Take engineering technician or GIS work and pursue board-identified gaps within the household budget.",
+    "first_3_actions_this_week": [
+      "Identify the home-state board’s foreign-degree contact.",
+      "Request a transcript and course-description list from the school.",
+      "Save three supervised design or technician vacancies."
+    ],
+    "combines_well_with": [
+      "C02",
+      "C05"
+    ]
+  },
+  {
+    "id": "C02",
+    "name": "Water and environmental compliance technician",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "impact",
+      "health"
+    ],
+    "summary": "Use engineering and research skills to earn a paycheck in sampling, reporting, or permit recordkeeping and build reusable compliance tools.",
+    "strengths_used": [
+      "Water and environmental coursework",
+      "Research",
+      "Spreadsheet analysis"
+    ],
+    "interests_served": [
+      "Protecting water quality",
+      "Educating staff"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Little capital",
+        "mitigation": "Target employers that provide safety gear, sampling tools, and training."
+      },
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Rehearse chain-of-custody handoffs and practice written inspection summaries."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 450,
+      "hours_per_week": 5,
+      "english_demand": "med",
+      "credential_needed": "Posting-specific education, driver’s license, and safety training. Confirm whether work requires employer-paid certifications."
+    },
+    "phases": {
+      "0-3mo": [
+        "Compare lab, municipal stormwater, and consulting openings for schedule and driving.",
+        "Create a mock sampling log using public data."
+      ],
+      "3-12mo": [
+        "Enter as a technician and learn chain of custody, reporting deadlines, and field safety under supervision."
+      ],
+      "1-3yr": [
+        "Own a reporting calendar or QA review and negotiate defined field hours."
+      ],
+      "3-5yr": [
+        "Sell reporting workflow setup or training within employer policies and professional scope."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$41,000–$59,000",
+      "36mo": "$50,000–$73,000",
+      "basis": "Estimated entry technician to experienced technician or reporting coordinator. BLS Environmental Science and Protection Technicians provides a national occupation comparator. https://www.bls.gov/ooh/life-physical-and-social-science/environmental-science-and-protection-technicians.htm"
+    },
+    "risk": {
+      "political": 2,
+      "intellectual": 5,
+      "financial": 2,
+      "physical": 5,
+      "social": 4,
+      "emotional": 4
+    },
+    "goal_fit": {
+      "financial_independence": 7,
+      "impact": 8,
+      "family_time": 7,
+      "health": 7
+    },
+    "time_to_stability_months": 7,
+    "failure_modes": [
+      "Seasonal openings",
+      "Travel or field exposure exceeds household limits",
+      "Employers want local permit experience"
+    ],
+    "fallback": "Apply to fixed-site lab sample receiving or utility records roles with predictable hours.",
+    "first_3_actions_this_week": [
+      "Read five local permit technician postings.",
+      "Make a one-page public-data sampling log.",
+      "Ask one employer about travel, shift, and safety training."
+    ],
+    "combines_well_with": [
+      "C01",
+      "C08",
+      "C12"
+    ]
+  },
+  {
+    "id": "C03",
+    "name": "Data analyst and business intelligence",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "time-family",
+      "growth"
+    ],
+    "summary": "Use Terry’s analysis and research background to take a salaried reporting role, then sell repeatable dashboards for a narrow industry.",
+    "strengths_used": [
+      "Data analysis",
+      "Research",
+      "Sustained computer work"
+    ],
+    "interests_served": [
+      "Automation",
+      "Explaining data"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Little capital",
+        "mitigation": "Use a local SQL database and a free dashboard tool with public data."
+      },
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Practice a brief dashboard walkthrough and send written notes with metric definitions."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 250,
+      "hours_per_week": 7,
+      "english_demand": "med",
+      "credential_needed": "No universal license. Employers may screen for degree equivalence or SQL and BI proficiency."
+    },
+    "phases": {
+      "0-3mo": [
+        "Build one construction or water dashboard with documented definitions and data checks."
+      ],
+      "3-12mo": [
+        "Apply for reporting, operations analyst, and BI coordinator roles and ask about meeting load."
+      ],
+      "1-3yr": [
+        "Own a reporting process from intake through QA and measure time savings."
+      ],
+      "3-5yr": [
+        "Sell a dashboard package with a fixed support window and revisit employment only after recurring income covers household costs."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$50,000–$73,000",
+      "36mo": "$68,000–$99,000",
+      "basis": "Estimated reporting analyst to established BI analyst. BLS Operations Research Analysts provides an adjacent quantitative benchmark; junior reporting roles may pay less. https://www.bls.gov/ooh/math/operations-research-analysts.htm"
+    },
+    "risk": {
+      "political": 1,
+      "intellectual": 7,
+      "financial": 3,
+      "physical": 1,
+      "social": 5,
+      "emotional": 5
+    },
+    "goal_fit": {
+      "financial_independence": 8,
+      "impact": 7,
+      "family_time": 8,
+      "health": 7
+    },
+    "time_to_stability_months": 9,
+    "failure_modes": [
+      "Interview screens require stronger SQL",
+      "Portfolio has no decision use case",
+      "Fully remote applications stall"
+    ],
+    "fallback": "Target local reporting coordinator or construction project-controls roles and keep one dashboard sample.",
+    "first_3_actions_this_week": [
+      "Pick a public dataset with a business question.",
+      "Write three SQL checks for missing values or duplicates.",
+      "Save five reporting jobs and list recurring skills."
+    ],
+    "combines_well_with": [
+      "C04",
+      "C07",
+      "C11"
+    ]
+  },
+  {
+    "id": "C04",
+    "name": "Workflow automation and integration specialist",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "impact",
+      "growth"
+    ],
+    "summary": "Enter through internal systems or operations work and turn proven automations into fixed-scope integration services.",
+    "strengths_used": [
+      "App-building experience",
+      "Troubleshooting",
+      "Process analysis"
+    ],
+    "interests_served": [
+      "Automation",
+      "New technology",
+      "Building a business"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Little capital",
+        "mitigation": "Develop with free tiers and sample data and have the client pay for production tools."
+      },
+      {
+        "weakness": "Busy job",
+        "mitigation": "Build one workflow with explicit failure handling before expanding the portfolio."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 400,
+      "hours_per_week": 7,
+      "english_demand": "med",
+      "credential_needed": "No universal license. Posting-specific vendor tooling and process experience matter more than optional badges."
+    },
+    "phases": {
+      "0-3mo": [
+        "Build a ticket or invoice routing demo with human approval, error alerts, and retry handling."
+      ],
+      "3-12mo": [
+        "Apply for business systems support or process analyst roles and show the demo plus operating instructions."
+      ],
+      "1-3yr": [
+        "Own an approved workflow and measure hours saved and exception rates."
+      ],
+      "3-5yr": [
+        "Offer two repeatable integrations with defined access, acceptance tests, and maintenance terms."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$52,000–$78,000",
+      "36mo": "$71,000–$103,000",
+      "basis": "Estimated systems support or process analyst to integration specialist. BLS Computer Systems Analysts is the adjacent career comparator. https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm"
+    },
+    "risk": {
+      "political": 2,
+      "intellectual": 8,
+      "financial": 4,
+      "physical": 1,
+      "social": 6,
+      "emotional": 5
+    },
+    "goal_fit": {
+      "financial_independence": 9,
+      "impact": 7,
+      "family_time": 7,
+      "health": 6
+    },
+    "time_to_stability_months": 10,
+    "failure_modes": [
+      "Demo fails on exceptions",
+      "Client requirements change",
+      "Vendor licensing eats the margin"
+    ],
+    "fallback": "Take an internal application support or BI role and concentrate on one platform.",
+    "first_3_actions_this_week": [
+      "Map a repetitive workflow with an approval step.",
+      "Mock it with synthetic records.",
+      "Collect five postings for business systems support or automation."
+    ],
+    "combines_well_with": [
+      "C03",
+      "C09",
+      "C11"
+    ]
+  },
+  {
+    "id": "C05",
+    "name": "GIS mapping and asset inventory",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "impact",
+      "time-family"
+    ],
+    "summary": "Use spatial and civil domain knowledge to land a mapping role and build toward paid asset inventory and map maintenance.",
+    "strengths_used": [
+      "Engineering background",
+      "Data cleanup",
+      "Sustained computer work"
+    ],
+    "interests_served": [
+      "Infrastructure mapping",
+      "Making information accessible"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Little capital",
+        "mitigation": "Use QGIS and open government data for a portfolio."
+      },
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Document layer definitions and show results in a short annotated map."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 300,
+      "hours_per_week": 6,
+      "english_demand": "low",
+      "credential_needed": "Technician requirements vary by posting. Land surveying and some certified deliverables are separately regulated."
+    },
+    "phases": {
+      "0-3mo": [
+        "Build a local infrastructure or flood map and document projection and source quality."
+      ],
+      "3-12mo": [
+        "Apply for GIS technician and utility asset data roles and check how much fieldwork is required."
+      ],
+      "1-3yr": [
+        "Handle updates, validation, and scripts for a maintained asset dataset."
+      ],
+      "3-5yr": [
+        "Sell mapping and data maintenance to small organizations and refer regulated surveying to licensed providers."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$43,000–$62,000",
+      "36mo": "$55,000–$81,000",
+      "basis": "Estimated technician to GIS specialist. BLS Surveying and Mapping Technicians is the entry comparator. https://www.bls.gov/ooh/architecture-and-engineering/surveying-and-mapping-technicians.htm"
+    },
+    "risk": {
+      "political": 2,
+      "intellectual": 6,
+      "financial": 2,
+      "physical": 3,
+      "social": 4,
+      "emotional": 4
+    },
+    "goal_fit": {
+      "financial_independence": 7,
+      "impact": 8,
+      "family_time": 8,
+      "health": 8
+    },
+    "time_to_stability_months": 8,
+    "failure_modes": [
+      "Employers require ArcGIS experience",
+      "Jobs combine extensive field travel",
+      "Portfolio lacks spatial QA"
+    ],
+    "fallback": "Target utility asset records or CAD/GIS assistant roles and show cross-tool skills.",
+    "first_3_actions_this_week": [
+      "Download a city open-data layer.",
+      "Install QGIS and make one map.",
+      "Compare five GIS roles for software and field requirements."
+    ],
+    "combines_well_with": [
+      "C01",
+      "C02",
+      "C08"
+    ]
+  },
+  {
+    "id": "C06",
+    "name": "Construction estimating and bid support",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "growth"
+    ],
+    "summary": "Convert Terry’s construction experience into an estimator paycheck, then build a takeoff service with clear limits on turnaround.",
+    "strengths_used": [
+      "Construction experience",
+      "Numeracy",
+      "Reading technical material"
+    ],
+    "interests_served": [
+      "Building a business",
+      "Improving bid workflows"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Use a written scope checklist and rehearse a bid handoff."
+      },
+      {
+        "weakness": "Little capital",
+        "mitigation": "Use employer software and public bid plans for practice."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 350,
+      "hours_per_week": 6,
+      "english_demand": "med",
+      "credential_needed": "No universal license for employed estimators. Confirm trade knowledge and software expectations in postings."
+    },
+    "phases": {
+      "0-3mo": [
+        "Complete one quantity takeoff with exclusions and a peer or mentor check."
+      ],
+      "3-12mo": [
+        "Apply for junior estimator, takeoff assistant, and subcontractor bid support roles."
+      ],
+      "1-3yr": [
+        "Own estimate accuracy on one trade and track quantities against actuals."
+      ],
+      "3-5yr": [
+        "Provide takeoffs for small contractors with explicit exclusions, revision limits, and no guaranteed bid outcome."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$49,000–$68,000",
+      "36mo": "$62,000–$91,000",
+      "basis": "Estimated assistant estimator to established estimator. BLS Cost Estimators is the wage comparator. https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm"
+    },
+    "risk": {
+      "political": 1,
+      "intellectual": 6,
+      "financial": 3,
+      "physical": 3,
+      "social": 5,
+      "emotional": 6
+    },
+    "goal_fit": {
+      "financial_independence": 8,
+      "impact": 6,
+      "family_time": 6,
+      "health": 7
+    },
+    "time_to_stability_months": 7,
+    "failure_modes": [
+      "Bid deadlines collide with family time",
+      "Unfamiliar trades cause takeoff errors",
+      "Local construction slows"
+    ],
+    "fallback": "Apply for salaried bid coordination or C07 project-controls assistant jobs.",
+    "first_3_actions_this_week": [
+      "Choose one familiar trade.",
+      "Download a public bid plan set.",
+      "Measure one scope and note exclusions."
+    ],
+    "combines_well_with": [
+      "C07",
+      "C11"
+    ]
+  },
+  {
+    "id": "C07",
+    "name": "Construction project controls and scheduling",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "time-family",
+      "growth"
+    ],
+    "summary": "Earn a paycheck tracking schedule and cost on infrastructure projects, then sell focused reporting and scheduling support.",
+    "strengths_used": [
+      "Construction experience",
+      "Spreadsheet analysis",
+      "Reading plans"
+    ],
+    "interests_served": [
+      "Solving scheduling problems",
+      "Automation"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Use a written variance summary before each progress review."
+      },
+      {
+        "weakness": "Busy job",
+        "mitigation": "Practice on one short mock schedule with a weekly update."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 400,
+      "hours_per_week": 6,
+      "english_demand": "med",
+      "credential_needed": "Employer-specific. Ask about scheduling software and whether project-management credentials are needed after hire."
+    },
+    "phases": {
+      "0-3mo": [
+        "Create a baseline schedule, a progress update, and a cost variance explanation."
+      ],
+      "3-12mo": [
+        "Apply for project-controls assistant, scheduler assistant, and cost coordinator roles."
+      ],
+      "1-3yr": [
+        "Build an auditable baseline and change log on a live project under review."
+      ],
+      "3-5yr": [
+        "Sell monthly updates and progress reports to small contractors with agreed data cutoffs."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$49,000–$71,000",
+      "36mo": "$66,000–$96,000",
+      "basis": "Estimated assistant controls to scheduler or cost analyst. BLS Project Management Specialists is a broad comparator covering more senior and different-industry roles. https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm"
+    },
+    "risk": {
+      "political": 2,
+      "intellectual": 6,
+      "financial": 3,
+      "physical": 3,
+      "social": 6,
+      "emotional": 6
+    },
+    "goal_fit": {
+      "financial_independence": 8,
+      "impact": 7,
+      "family_time": 6,
+      "health": 7
+    },
+    "time_to_stability_months": 8,
+    "failure_modes": [
+      "Site travel or deadline overtime takes over",
+      "Hiring managers require Primavera P6",
+      "Input quality prevents credible forecasts"
+    ],
+    "fallback": "Take an estimating or document-control role and pursue internal scheduling assignments.",
+    "first_3_actions_this_week": [
+      "Build a ten-activity construction schedule.",
+      "Show the impact of a one-week delivery delay.",
+      "Compare five openings for travel and scheduling tools."
+    ],
+    "combines_well_with": [
+      "C03",
+      "C06"
+    ]
+  },
+  {
+    "id": "C08",
+    "name": "Municipal or utility asset and work-order coordinator",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "time-family",
+      "health",
+      "impact"
+    ],
+    "summary": "Seek a public works or utility job with a predictable shift and clear benefits, then test a small asset-data service where permitted.",
+    "strengths_used": [
+      "Construction context",
+      "Data analysis",
+      "Infrastructure coursework"
+    ],
+    "interests_served": [
+      "Public service",
+      "Making operations more reliable"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Job insecurity",
+        "mitigation": "Compare permanent classifications, probation, and funding before accepting."
+      },
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Practice a concise written work-order escalation and a structured interview answer."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 250,
+      "hours_per_week": 5,
+      "english_demand": "med",
+      "credential_needed": "Employer-specific civil-service rules, education equivalency, and any driver’s license requirement. Check each posting."
+    },
+    "phases": {
+      "0-3mo": [
+        "Compare permanent asset, maintenance planning, and work-order openings on local agency sites."
+      ],
+      "3-12mo": [
+        "Submit tailored applications with complete supplemental forms and compare net pay, shift, probation, and retirement vesting."
+      ],
+      "1-3yr": [
+        "Own a work-order backlog metric and learn an asset management system."
+      ],
+      "3-5yr": [
+        "If employer rules permit, pilot data cleanup for organizations outside the agency’s vendor and service conflicts."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$43,000–$62,000",
+      "36mo": "$53,000–$78,000",
+      "basis": "Estimated coordinator to experienced asset or maintenance planner. Validate against public agency pay grades and pension documents. BLS Production, Planning, and Expediting Clerks is a rough scheduling comparator. https://www.bls.gov/oes/current/oes435061.htm"
+    },
+    "risk": {
+      "political": 3,
+      "intellectual": 5,
+      "financial": 2,
+      "physical": 2,
+      "social": 4,
+      "emotional": 4
+    },
+    "goal_fit": {
+      "financial_independence": 7,
+      "impact": 8,
+      "family_time": 9,
+      "health": 8
+    },
+    "time_to_stability_months": 9,
+    "failure_modes": [
+      "Civil-service hiring takes months",
+      "Offer falls under household floor after deductions",
+      "Emergency coverage disrupts schedule"
+    ],
+    "fallback": "Apply to private utility contractors or engineering records roles while keeping public applications open.",
+    "first_3_actions_this_week": [
+      "List three agencies or utilities within commuting distance.",
+      "Collect their published pay plans or postings.",
+      "Check one opening for shifts, probation, and required documents."
+    ],
+    "combines_well_with": [
+      "C02",
+      "C05",
+      "C12"
+    ]
+  },
+  {
+    "id": "C09",
+    "name": "Written-channel application support",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "time-family",
+      "growth"
+    ],
+    "summary": "Use app-building experience to get a support job centered on tickets and documentation, then test paid onboarding for small software teams.",
+    "strengths_used": [
+      "App-building experience",
+      "Computer troubleshooting",
+      "Reading documentation"
+    ],
+    "interests_served": [
+      "Educating users",
+      "New technology"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Search explicitly for email and ticket queues and ask how much telephone support is required."
+      },
+      {
+        "weakness": "Family time",
+        "mitigation": "Filter for fixed shifts and ask about weekend rotation."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 200,
+      "hours_per_week": 5,
+      "english_demand": "low",
+      "credential_needed": "Employer-specific. Support samples and basic troubleshooting can demonstrate skill where degree requirements are flexible."
+    },
+    "phases": {
+      "0-3mo": [
+        "Write three ticket responses with reproduction steps, evidence, and a resolution check."
+      ],
+      "3-12mo": [
+        "Apply to application support and software onboarding jobs with a published shift and limited phone work."
+      ],
+      "1-3yr": [
+        "Specialize in a product or integration and move into escalation or knowledge base ownership."
+      ],
+      "3-5yr": [
+        "Sell onboarding guides and recurring documentation upkeep for small software teams."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$42,000–$62,000",
+      "36mo": "$56,000–$81,000",
+      "basis": "Estimated software support to senior application support or escalation specialist. BLS Computer Support Specialists provides a broad cross-industry comparator. https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm"
+    },
+    "risk": {
+      "political": 1,
+      "intellectual": 5,
+      "financial": 2,
+      "physical": 1,
+      "social": 4,
+      "emotional": 5
+    },
+    "goal_fit": {
+      "financial_independence": 7,
+      "impact": 6,
+      "family_time": 8,
+      "health": 8
+    },
+    "time_to_stability_months": 7,
+    "failure_modes": [
+      "Remote roles require heavy phone coverage",
+      "Night shifts disrupt sleep",
+      "Tier-one work offers limited progression"
+    ],
+    "fallback": "Take a local hybrid application support role or pivot to technical documentation using the same samples.",
+    "first_3_actions_this_week": [
+      "Write a response to a fictional login ticket.",
+      "Find five postings and mark phone and on-call requirements.",
+      "Draft one reusable troubleshooting article."
+    ],
+    "combines_well_with": [
+      "C04",
+      "C10"
+    ]
+  },
+  {
+    "id": "C10",
+    "name": "Technical writing and procedures documentation",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "impact",
+      "time-family"
+    ],
+    "summary": "Turn Terry’s engineering and software knowledge into clear procedures and guides, then sell documentation packages.",
+    "strengths_used": [
+      "Reading and learning",
+      "Engineering background",
+      "App-building experience"
+    ],
+    "interests_served": [
+      "Educating people",
+      "Explaining technology"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Send written discovery questions ahead of short interviews and return drafts for review."
+      },
+      {
+        "weakness": "Limited time",
+        "mitigation": "Build two short samples before committing to a certification or extensive portfolio."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 150,
+      "hours_per_week": 5,
+      "english_demand": "low",
+      "credential_needed": "No universal license. Employers may require writing samples, domain knowledge, and subject-matter review."
+    },
+    "phases": {
+      "0-3mo": [
+        "Create a public-data procedure and a software quickstart, each tested by a reader."
+      ],
+      "3-12mo": [
+        "Apply for documentation specialist and technical writer openings in software, utilities, or engineering."
+      ],
+      "1-3yr": [
+        "Own content updates alongside releases or procedure changes and track recurring user questions."
+      ],
+      "3-5yr": [
+        "Sell procedure and onboarding packages with scheduled revisions and subject-matter sign-off."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$46,000–$69,000",
+      "36mo": "$63,000–$94,000",
+      "basis": "Estimated documentation specialist to technical writer. BLS Technical Writers includes experienced writers in higher-paying sectors. https://www.bls.gov/ooh/media-and-communication/technical-writers.htm"
+    },
+    "risk": {
+      "political": 1,
+      "intellectual": 6,
+      "financial": 2,
+      "physical": 1,
+      "social": 4,
+      "emotional": 4
+    },
+    "goal_fit": {
+      "financial_independence": 8,
+      "impact": 7,
+      "family_time": 9,
+      "health": 8
+    },
+    "time_to_stability_months": 9,
+    "failure_modes": [
+      "Writing samples lack reader testing",
+      "Postings combine writing with frequent live training",
+      "Contract demand is lumpy"
+    ],
+    "fallback": "Target internal knowledge base, document control, or written application support jobs.",
+    "first_3_actions_this_week": [
+      "Write a one-page guide for a tool Terry knows.",
+      "Ask a reader to complete the steps unaided.",
+      "Compare five ads for portfolio requirements."
+    ],
+    "combines_well_with": [
+      "C02",
+      "C09",
+      "C12"
+    ]
+  },
+  {
+    "id": "C11",
+    "name": "Part-time freelance reporting and automation",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "time-family",
+      "growth"
+    ],
+    "summary": "Use narrowly scoped paid projects as a second income stream while keeping a paycheck, then consider self-employment when contracts support the household.",
+    "strengths_used": [
+      "Business experience",
+      "App-building",
+      "Data analysis"
+    ],
+    "interests_served": [
+      "Building a business",
+      "Automation"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Little capital",
+        "mitigation": "Use paid milestones, existing tools, and a written scope before committing cash."
+      },
+      {
+        "weakness": "Busy job",
+        "mitigation": "Cap active projects at one and avoid live support commitments."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 500,
+      "hours_per_week": 6,
+      "english_demand": "med",
+      "credential_needed": "No universal occupational license. Check local business registration, tax, data privacy, and employer outside-work rules."
+    },
+    "phases": {
+      "0-3mo": [
+        "Offer one spreadsheet cleanup or report automation with written acceptance criteria and show a synthetic-data example."
+      ],
+      "3-12mo": [
+        "Seek a paid pilot and keep the paycheck while measuring lead conversion and actual delivery hours."
+      ],
+      "1-3yr": [
+        "Aim for repeat work from multiple clients and build a cash reserve before reducing paid employment."
+      ],
+      "3-5yr": [
+        "Consider a full transition only if recurring contracts cover taxes, insurance, reserves, and household essentials across slow months."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$0–$12,000",
+      "36mo": "$8,000–$36,000",
+      "basis": "Estimated annual side-business gross revenue before expenses and taxes. At 12 months assume 0–4 billable hours/week at up to $60 for 50 weeks. At 36 months assume 4–9 billable hours/week at $50–$80 for 50 weeks, after a deliberate increase from the initial time budget."
+    },
+    "risk": {
+      "political": 1,
+      "intellectual": 7,
+      "financial": 6,
+      "physical": 1,
+      "social": 7,
+      "emotional": 7
+    },
+    "goal_fit": {
+      "financial_independence": 9,
+      "impact": 6,
+      "family_time": 5,
+      "health": 6
+    },
+    "time_to_stability_months": 18,
+    "failure_modes": [
+      "No paying buyers",
+      "One client dominates revenue",
+      "Support hours cut into sleep and family time"
+    ],
+    "fallback": "Stop unpaid outreach after a defined pilot window and reuse the demo in salaried BI or systems applications.",
+    "first_3_actions_this_week": [
+      "Write the scope for a single deliverable.",
+      "Create a sample with synthetic data.",
+      "Offer a paid pilot to one warm contact."
+    ],
+    "combines_well_with": [
+      "C03",
+      "C04",
+      "C06"
+    ]
+  },
+  {
+    "id": "C12",
+    "name": "Engineering document control and quality records",
+    "category": "career",
+    "dimensions": [
+      "financial",
+      "career",
+      "time-family",
+      "health"
+    ],
+    "summary": "Use plan-reading and research skills to stabilize income in engineering records, then offer version-control setup and documentation audits.",
+    "strengths_used": [
+      "Construction documentation familiarity",
+      "Attention to detail",
+      "Computer work"
+    ],
+    "interests_served": [
+      "Process improvement",
+      "Helping teams learn"
+    ],
+    "weaknesses_and_mitigation": [
+      {
+        "weakness": "Intermediate spoken English",
+        "mitigation": "Practice clear written transmittals and keep a glossary for handoffs."
+      },
+      {
+        "weakness": "Little capital",
+        "mitigation": "Use a spreadsheet-based revision log and public sample files."
+      }
+    ],
+    "constraints": {
+      "startup_capital_usd": 200,
+      "hours_per_week": 5,
+      "english_demand": "low",
+      "credential_needed": "No universal license. Employers may require experience with a document management platform or project quality systems."
+    },
+    "phases": {
+      "0-3mo": [
+        "Build a revision register, approval checklist, and sample transmittal."
+      ],
+      "3-12mo": [
+        "Apply to document control and QA records coordinator roles and check submission deadline overtime."
+      ],
+      "1-3yr": [
+        "Own traceability and reconcile approved files with what project teams actually use."
+      ],
+      "3-5yr": [
+        "Offer document-system setup and periodic cleanup with a fixed review cadence."
+      ]
+    },
+    "income_estimate": {
+      "12mo": "$42,000–$60,000",
+      "36mo": "$54,000–$78,000",
+      "basis": "Estimated records coordinator to lead document controller. Compare local job bands. BLS File Clerks is a lower-complexity comparator and does not capture construction platform or quality-system responsibilities. https://www.bls.gov/oes/current/oes434071.htm"
+    },
+    "risk": {
+      "political": 1,
+      "intellectual": 5,
+      "financial": 2,
+      "physical": 1,
+      "social": 4,
+      "emotional": 4
+    },
+    "goal_fit": {
+      "financial_independence": 7,
+      "impact": 6,
+      "family_time": 8,
+      "health": 8
+    },
+    "time_to_stability_months": 6,
+    "failure_modes": [
+      "Role is short-term project staffing",
+      "Version responsibility comes without approval authority",
+      "Limited pay growth"
+    ],
+    "fallback": "Apply for permanent utility asset records roles or use the portfolio to move into technical writing.",
+    "first_3_actions_this_week": [
+      "Create a revision register for fictional drawings.",
+      "Write one transmittal and approval checklist.",
+      "Compare five openings for permanence and overtime."
+    ],
+    "combines_well_with": [
+      "C07",
+      "C08",
+      "C10"
+    ]
+  }
+]
