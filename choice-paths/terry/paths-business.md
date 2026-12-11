@@ -10,23 +10,23 @@ Task CPP-T02. The "without being employed" end of Terry's bridge: 15 paths towar
 
 Fit score = goal fit weighted (financial independence 35%, impact 25%, family time 25%, health 15%) on a 0–100 scale, **minus 15 points for each point by which a path's risk goes more than 2 above Terry's tolerance on any axis**, minus a small amount for slow time to stability ((months − 12) / 2). No path goes over a tolerance by more than 2, so no penalty applies. The axes closest to the limit are noted under "Risk watch".
 
-| Rank | ID | Path | Fit | FI | Impact | Family | Health | Start $ | h/wk | English | Stable in (mo) | Risk watch |
+| Rank | ID | Path | Fit | FI | Impact | Family | Health | Start $ (max) | h/wk (max) | English | Stable in (mo) | Risk watch |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | B01 | AI & automation agency for small trades businesses | 57.5 | 8 | 5 | 5 | 5 | $100–$400 | 8–15 | med | 18 | within tolerance |
-| 2 | B03 | FE/PE engineering exam prep (courses + YouTube) | 54.5 | 6 | 8 | 6 | 5 | $400–$900 | 8–12 | med | 30 | within tolerance |
-| 3 | B15 | Licensed curriculum: 'foreign-trained engineer to US career' program | 54.0 | 6 | 9 | 6 | 5 | $0–$500 | 4–10 | high | 36 | social 7 vs 6 |
-| 4 | B06 | Data & research-as-a-service | 53.5 | 6 | 4 | 6 | 5 | $0–$200 | 6–15 | med | 12 | within tolerance |
-| 5 | B05 | Diaspora digital & tax-season services | 52.0 | 7 | 7 | 4 | 4 | $300–$1,500 | 5–10 off-season, 15–20 in Feb–Apr | low | 24 | within tolerance |
-| 6 | B08 | Stormwater & water-compliance support for small contractors | 51.5 | 6 | 7 | 4 | 6 | $300–$1,500 | 6–12 | med | 24 | within tolerance |
-| 7 | B07 | Drone site mapping & progress documentation for contractors | 51.0 | 6 | 4 | 5 | 7 | $1,000–$2,000 | 6–12 | low | 18 | financial 4 vs 3 |
-| 8 | B02 | Micro-SaaS for contractors and field crews | 48.0 | 7 | 4 | 6 | 5 | $50–$500 | 8–15 | low | 30 | within tolerance |
-| 9 | B10 | Niche newsletter + content brand ('AI for the trades' or 'immigrant engineer playbook') | 48.0 | 5 | 7 | 7 | 5 | $0–$300 | 3–6 | med | 36 | within tolerance |
-| 10 | B04 | Native-language tech & AI education channel | 47.0 | 4 | 9 | 6 | 5 | $0–$300 | 6–12 | low | 36 | within tolerance |
-| 11 | B14 | Gig & rideshare driver earnings analytics and community | 46.0 | 5 | 6 | 6 | 5 | $0–$300 | 4–10 | low | 30 | within tolerance |
-| 12 | B12 | House-hacking: rent a room or space in the existing home | 43.5 | 6 | 1 | 5 | 5 | $300–$1,500 | 1–3 after setup | low | 4 | within tolerance |
-| 13 | B11 | Buy a micro online business (seller-financed or under $2k) | 42.0 | 6 | 2 | 7 | 5 | $500–$2,000 for a first micro deal | 4–10 | low | 30 | financial 5 vs 3 |
-| 14 | B09 | Digital products & templates for trades and gig workers | 40.5 | 4 | 3 | 7 | 5 | $20–$200 | 4–8 | low | 24 | within tolerance |
-| 15 | B13 | Community digital-skills social enterprise (nonprofit or fiscally sponsored) | 39.0 | 2 | 10 | 4 | 6 | $0–$600 | 4–10 | med | 36 | social 7 vs 6 |
+| 1 | B01 | AI & automation agency for small trades businesses | 57.5 | 8 | 5 | 5 | 5 | $400 | 15 | med | 18 | within tolerance |
+| 2 | B03 | FE/PE engineering exam prep (courses + YouTube) | 54.5 | 6 | 8 | 6 | 5 | $900 | 12 | med | 30 | within tolerance |
+| 3 | B15 | Licensed curriculum: 'foreign-trained engineer to US career' program | 54.0 | 6 | 9 | 6 | 5 | $500 | 10 | high | 36 | social 7 vs 6 |
+| 4 | B06 | Data & research-as-a-service | 53.5 | 6 | 4 | 6 | 5 | $200 | 15 | med | 12 | within tolerance |
+| 5 | B05 | Diaspora digital & tax-season services | 52.0 | 7 | 7 | 4 | 4 | $1,500 | 20 | low | 24 | within tolerance |
+| 6 | B08 | Stormwater & water-compliance support for small contractors | 51.5 | 6 | 7 | 4 | 6 | $1,500 | 12 | med | 24 | within tolerance |
+| 7 | B07 | Drone site mapping & progress documentation for contractors | 51.0 | 6 | 4 | 5 | 7 | $2,000 | 12 | low | 18 | financial 4 vs 3 |
+| 8 | B02 | Micro-SaaS for contractors and field crews | 48.0 | 7 | 4 | 6 | 5 | $500 | 15 | low | 30 | within tolerance |
+| 9 | B10 | Niche newsletter + content brand ('AI for the trades' or 'immigrant engineer playbook') | 48.0 | 5 | 7 | 7 | 5 | $300 | 6 | med | 36 | within tolerance |
+| 10 | B04 | Native-language tech & AI education channel | 47.0 | 4 | 9 | 6 | 5 | $300 | 12 | low | 36 | within tolerance |
+| 11 | B14 | Gig & rideshare driver earnings analytics and community | 46.0 | 5 | 6 | 6 | 5 | $300 | 10 | low | 30 | within tolerance |
+| 12 | B12 | House-hacking: rent a room or space in the existing home | 43.5 | 6 | 1 | 5 | 5 | $1,500 | 3 | low | 4 | within tolerance |
+| 13 | B11 | Buy a micro online business (seller-financed or under $2k) | 42.0 | 6 | 2 | 7 | 5 | $2,000 | 10 | low | 30 | financial 5 vs 3 |
+| 14 | B09 | Digital products & templates for trades and gig workers | 40.5 | 4 | 3 | 7 | 5 | $200 | 8 | low | 24 | within tolerance |
+| 15 | B13 | Community digital-skills social enterprise (nonprofit or fiscally sponsored) | 39.0 | 2 | 10 | 4 | 6 | $600 | 10 | med | 36 | social 7 vs 6 |
 
 ### How to read it
 
@@ -46,8 +46,8 @@ Set up off-the-shelf automations (missed-call text-back, online booking, quote f
 
 - **Strengths used:** long hours on a computer; fast self-learning of new tools; construction industry knowledge; app-building and data experience
 - **Interests served:** automation; new tech; building business; solving problems
-- **Start-up capital:** $100–$400 (tool trials, domain, a cheap self-hosted n8n server ~$5–$10/mo)
-- **Hours/week:** 8–15 · **English demand:** med
+- **Start-up capital (max):** $400 · **Hours/week (max):** 15 · **English demand:** med
+- **Constraint notes:** Capital: $100–$400 (tool trials, domain, a cheap self-hosted n8n server ~$5–$10/mo). Hours/week: 8–15.
 - **Credential:** None legally; a basic LLC (state fee ~$50–$500) and general liability are advisable once paid.
 - **Income (estimate):** 12 mo $4k–$30k; 36 mo $40k–$120k. *Basis:* Estimate. Common small-business automation retainers are roughly $300–$1,500/mo per client plus $500–$3,000 setup (freelance marketplace and agency pricing pages, 2024–2026). 12-mo range assumes 1–4 clients ramping mid-year; 36-mo assumes 6–12 retainers at ~$600–$900/mo average with ~15% churn.
 - **Risk demanded (0–10):** political 1, intellectual 6, financial 2, physical 1, social 6, emotional 5
@@ -77,8 +77,8 @@ A small, focused web app that solves one painful job for small construction/fiel
 
 - **Strengths used:** app-building experience; construction knowledge; long computer hours; data analysis
 - **Interests served:** building business; automation; new tech
-- **Start-up capital:** $50–$500 (domain, hosting free tiers, Stripe has no monthly fee, AI coding tool ~$20/mo)
-- **Hours/week:** 8–15 · **English demand:** low
+- **Start-up capital (max):** $500 · **Hours/week (max):** 15 · **English demand:** low
+- **Constraint notes:** Capital: $50–$500 (domain, hosting free tiers, Stripe has no monthly fee, AI coding tool ~$20/mo). Hours/week: 8–15.
 - **Credential:** None
 - **Income (estimate):** 12 mo $0–$6k; 36 mo $10k–$70k. *Basis:* Estimate. Most micro-SaaS earn little in year one; reaching 50–150 subscribers at $25–$40/mo in 3 years gives ~$15k–$70k ARR. Public indie-hacker revenue reports show a wide spread and many products earning under $1k MRR.
 - **Risk demanded (0–10):** political 1, intellectual 8, financial 2, physical 1, social 3, emotional 6
@@ -108,8 +108,8 @@ Teach the NCEES FE exam (Civil or Environmental) through worked-problem YouTube 
 
 - **Strengths used:** engineering degree (civil/water/environmental); reading and learning; long computer hours
 - **Interests served:** educating people; critical thinking; impactful work
-- **Start-up capital:** $400–$900 (FE exam fee $175 per NCEES as of 2024–25, verify current; NCEES Credentials Evaluation for a foreign degree ~$350; mic ~$75; FE Reference Handbook is a free PDF)
-- **Hours/week:** 8–12 · **English demand:** med
+- **Start-up capital (max):** $900 · **Hours/week (max):** 12 · **English demand:** med
+- **Constraint notes:** Capital: $400–$900 (FE exam fee $175 per NCEES as of 2024–25, verify current; NCEES Credentials Evaluation for a foreign degree ~$350; mic ~$75; FE Reference Handbook is a free PDF). Hours/week: 8–12.
 - **Credential:** None legally to teach; passing the FE (and, where the state requires, a foreign-degree evaluation) gives credibility.
 - **Income (estimate):** 12 mo $0–$5k; 36 mo $10k–$60k. *Basis:* Estimate. NCEES reports tens of thousands of FE attempts per year; established FE prep courses sell at ~$100–$1,000. 36-mo range assumes 150–500 course sales at ~$70–$120 net plus modest YouTube ads (YouTube Partner Program requires 1,000 subscribers + 4,000 public watch hours in 12 months).
 - **Risk demanded (0–10):** political 1, intellectual 7, financial 2, physical 0, social 5, emotional 5
@@ -139,8 +139,8 @@ A YouTube/TikTok channel plus WhatsApp/Telegram community teaching practical dat
 
 - **Strengths used:** native language fluency; data analysis; automation and AI tool knowledge; reading and learning
 - **Interests served:** educating people; new tech; impactful work benefiting many
-- **Start-up capital:** $0–$300
-- **Hours/week:** 6–12 · **English demand:** low
+- **Start-up capital (max):** $300 · **Hours/week (max):** 12 · **English demand:** low
+- **Constraint notes:** Capital: $0–$300. Hours/week: 6–12.
 - **Credential:** None
 - **Income (estimate):** 12 mo $0–$3k; 36 mo $5k–$40k. *Basis:* Estimate. YouTube ad revenue depends heavily on viewer country (RPMs for many emerging-market audiences are a fraction of US RPMs, often well under $2 per 1,000 views), so income leans on diaspora viewers, courses and sponsors. Range assumes a 10k–50k subscriber channel by month 36.
 - **Risk demanded (0–10):** political 3, intellectual 5, financial 1, physical 0, social 6, emotional 6
@@ -170,8 +170,8 @@ A trusted one-stop service for Terry's immigrant community: seasonal individual 
 
 - **Strengths used:** community trust and native language; data and numbers; gig/rideshare experience (understands 1099 drivers); reading regulations
 - **Interests served:** educating people; helping many; building business
-- **Start-up capital:** $300–$1,500 (PTIN ~$20/yr, verify current IRS fee; pay-per-return tax software; E&O insurance ~$300–$600/yr; EFIN application is free)
-- **Hours/week:** 5–10 off-season, 15–20 in Feb–Apr (exceeds 15 h/week for ~10 weeks; reduce rideshare hours that season) · **English demand:** low
+- **Start-up capital (max):** $1,500 · **Hours/week (max):** 20 · **English demand:** low
+- **Constraint notes:** Capital: $300–$1,500 (PTIN ~$20/yr, verify current IRS fee; pay-per-return tax software; E&O insurance ~$300–$600/yr; EFIN application is free). Hours/week: 5–10 off-season, 15–20 in Feb–Apr (exceeds 15 h/week for ~10 weeks; reduce rideshare hours that season).
 - **Credential:** IRS PTIN (required for paid preparers); EFIN to e-file; optional IRS Annual Filing Season Program or Enrolled Agent later. Some states (e.g. CA, NY, OR, MD) add preparer registration rules.
 - **Income (estimate):** 12 mo $3k–$15k; 36 mo $20k–$70k. *Basis:* Estimate. Average paid preparer fees for a simple 1040 are commonly reported around $150–$300 (NATP fee surveys); 1099 driver returns with Schedule C run higher. 36-mo assumes 150–300 returns plus 10–25 bookkeeping clients.
 - **Risk demanded (0–10):** political 3, intellectual 5, financial 2, physical 0, social 5, emotional 5
@@ -201,8 +201,8 @@ Deliver fixed-price data projects remotely: market/competitor research reports, 
 
 - **Strengths used:** data analysis and research; long computer hours; reading and learning
 - **Interests served:** critical thinking; solving problems; new tech
-- **Start-up capital:** $0–$200 (marketplace connects/bids, optional Power BI Pro)
-- **Hours/week:** 6–15 · **English demand:** med
+- **Start-up capital (max):** $200 · **Hours/week (max):** 15 · **English demand:** med
+- **Constraint notes:** Capital: $0–$200 (marketplace connects/bids, optional Power BI Pro). Hours/week: 6–15.
 - **Credential:** None; free/cheap certificates (Google Data Analytics, Microsoft PL-300 ~$165) help credibility.
 - **Income (estimate):** 12 mo $3k–$20k; 36 mo $25k–$80k. *Basis:* Estimate. Upwork data analysts commonly list $25–$75/h; at 6–12 billable h/week with ramp-up and platform fees (Upwork freelancer fee is a variable 0–15% per contract as of 2025, verify) yields these ranges.
 - **Risk demanded (0–10):** political 1, intellectual 7, financial 1, physical 0, social 4, emotional 4
@@ -232,8 +232,8 @@ Get an FAA Part 107 remote pilot certificate and sell weekly progress photos/vid
 
 - **Strengths used:** construction background; civil engineering (survey, volumes, drainage); learning new tech; comfort with physical work
 - **Interests served:** new tech; building business; construction tech
-- **Start-up capital:** $1,000–$2,000 (Part 107 knowledge test $175; capable drone ~$600–$1,500; liability insurance ~$50–$80/mo on-demand or annual). Check current FCC rules: since late 2025 new DJI models face US equipment-authorization limits, so verify which drones can be legally bought and used.
-- **Hours/week:** 6–12 · **English demand:** low
+- **Start-up capital (max):** $2,000 · **Hours/week (max):** 12 · **English demand:** low
+- **Constraint notes:** Capital: $1,000–$2,000 (Part 107 knowledge test $175; capable drone ~$600–$1,500; liability insurance ~$50–$80/mo on-demand or annual). Check current FCC rules: since late 2025 new DJI models face US equipment-authorization limits, so verify which drones can be legally bought and used.. Hours/week: 6–12.
 - **Credential:** FAA Part 107 Remote Pilot Certificate (renew via free online recurrent training every 24 months); register drone with FAA ($5).
 - **Income (estimate):** 12 mo $2k–$15k; 36 mo $15k–$60k. *Basis:* Estimate. Commercial drone pricing commonly runs ~$150–$500 per real-estate shoot and ~$300–$1,500 per construction mapping flight or monthly package; ranges assume 1–4 flights/week by year 3.
 - **Risk demanded (0–10):** political 2, intellectual 5, financial 4, physical 4, social 5, emotional 4
@@ -263,8 +263,8 @@ Small builders must follow EPA/state construction stormwater permits (SWPPP plan
 
 - **Strengths used:** water/environmental engineering degree; construction site experience; reading regulations; data recording
 - **Interests served:** solving big problems; impactful work (clean water); building business
-- **Start-up capital:** $300–$1,500 (state-dependent inspector courses, e.g. CA QSP/QSD or programs like CISEC, typically ~$200–$1,000; boots/PPE; general liability insurance)
-- **Hours/week:** 6–12 (some inspections fall on weekday mornings after storms, needs a flexible job) · **English demand:** med
+- **Start-up capital (max):** $1,500 · **Hours/week (max):** 12 · **English demand:** med
+- **Constraint notes:** Capital: $300–$1,500 (state-dependent inspector courses, e.g. CA QSP/QSD or programs like CISEC, typically ~$200–$1,000; boots/PPE; general liability insurance). Hours/week: 6–12 (some inspections fall on weekday mornings after storms, needs a flexible job).
 - **Credential:** Depends on state: some require certified inspectors or a QSD/QSP-type credential; preparing SWPPPs in some states requires a PE or certified professional.
 - **Income (estimate):** 12 mo $3k–$18k; 36 mo $25k–$80k. *Basis:* Estimate. SWPPP inspections are often billed around $100–$300 per inspection, weekly per site; 3–8 active sites by year 3 drives the range. Varies strongly by state and construction activity.
 - **Risk demanded (0–10):** political 3, intellectual 6, financial 2, physical 5, social 5, emotional 4
@@ -294,8 +294,8 @@ Sell downloadable Excel/Google Sheets and Notion templates: contractor estimate 
 
 - **Strengths used:** spreadsheet/data skills; construction and rideshare experience; long computer hours
 - **Interests served:** automation; building business; passive income
-- **Start-up capital:** $20–$200
-- **Hours/week:** 4–8 · **English demand:** low
+- **Start-up capital (max):** $200 · **Hours/week (max):** 8 · **English demand:** low
+- **Constraint notes:** Capital: $20–$200. Hours/week: 4–8.
 - **Credential:** None
 - **Income (estimate):** 12 mo $200–$5k; 36 mo $3k–$25k. *Basis:* Estimate. Template sales on Etsy/Gumroad typically $5–$40 per item; most shops sell a few items a month, a minority sell hundreds. Range assumes 1–2 hits in a catalog of 20–40.
 - **Risk demanded (0–10):** political 0, intellectual 4, financial 1, physical 0, social 2, emotional 4
@@ -325,8 +325,8 @@ A weekly email newsletter (with short LinkedIn/X posts) on one niche Terry knows
 
 - **Strengths used:** reading and learning; critical thinking; writing at the computer; multiple-industry experience
 - **Interests served:** educating people; deep conversation and ideas; new tech
-- **Start-up capital:** $0–$300
-- **Hours/week:** 3–6 · **English demand:** med
+- **Start-up capital (max):** $300 · **Hours/week (max):** 6 · **English demand:** med
+- **Constraint notes:** Capital: $0–$300. Hours/week: 3–6.
 - **Credential:** None
 - **Income (estimate):** 12 mo $0–$2k; 36 mo $5k–$40k. *Basis:* Estimate. B2B newsletter sponsorships are often priced around $20–$60 per 1,000 subscribers per send; a 5k–10k niche list with weekly sends supports the 36-mo range. The bigger value is leads for other paths.
 - **Risk demanded (0–10):** political 2, intellectual 6, financial 1, physical 0, social 5, emotional 5
@@ -356,8 +356,8 @@ Instead of starting from zero, buy a tiny, already-earning online asset: a templ
 
 - **Strengths used:** data analysis (due diligence); app-building (fix and improve); long computer hours
 - **Interests served:** building business; ownership; automation
-- **Start-up capital:** $500–$2,000 for a first micro deal (larger seller-financed deals exceed the $2k limit and push financial risk above tolerance; postpone until the first deal pays back)
-- **Hours/week:** 4–10 · **English demand:** low
+- **Start-up capital (max):** $2,000 · **Hours/week (max):** 10 · **English demand:** low
+- **Constraint notes:** Capital: $500–$2,000 for a first micro deal (larger seller-financed deals exceed the $2k limit and push financial risk above tolerance; postpone until the first deal pays back). Hours/week: 4–10.
 - **Credential:** None
 - **Income (estimate):** 12 mo $500–$3k; 36 mo $5k–$30k. *Basis:* Estimate. Small online businesses commonly sell around 2–4x annual profit (marketplace data); a $1.5k purchase typically earns $40–$75/mo, doubling profit plus reinvesting compounds slowly.
 - **Risk demanded (0–10):** political 0, intellectual 6, financial 5, physical 0, social 3, emotional 6
@@ -387,8 +387,8 @@ Use the home Terry already pays a mortgage on: rent a spare room mid-term to tra
 
 - **Strengths used:** existing home equity/asset; organization and research; construction skills for cheap fix-ups
 - **Interests served:** financial independence; practical problem solving
-- **Start-up capital:** $300–$1,500 (used furniture, lock, linens, listing fees; Furnished Finder charges landlords a flat annual listing fee, verify current)
-- **Hours/week:** 1–3 after setup · **English demand:** low
+- **Start-up capital (max):** $1,500 · **Hours/week (max):** 3 · **English demand:** low
+- **Constraint notes:** Capital: $300–$1,500 (used furniture, lock, linens, listing fees; Furnished Finder charges landlords a flat annual listing fee, verify current). Hours/week: 1–3 after setup.
 - **Credential:** None usually; check city rental registration/STR permits, HOA rules, mortgage occupancy terms and get a landlord/home-sharing insurance endorsement.
 - **Income (estimate):** 12 mo $3k–$12k; 36 mo $9k–$40k (cumulative, room rent only). *Basis:* Estimate. Furnished room rents in many US metros range roughly $600–$1,200/month; 70–90% occupancy. Depends heavily on location.
 - **Risk demanded (0–10):** political 1, intellectual 2, financial 3, physical 2, social 6, emotional 6
@@ -418,8 +418,8 @@ Run weekend classes for immigrants and low-income adults: computer basics, Excel
 
 - **Strengths used:** teaching through knowledge of data and tech; native language; immigrant lived experience
 - **Interests served:** educating people; impactful work benefiting many; deep conversation
-- **Start-up capital:** $0–$600 (Form 1023-EZ IRS fee is $275 if forming a 501(c)(3) later; state incorporation fees vary)
-- **Hours/week:** 4–10 · **English demand:** med
+- **Start-up capital (max):** $600 · **Hours/week (max):** 10 · **English demand:** med
+- **Constraint notes:** Capital: $0–$600 (Form 1023-EZ IRS fee is $275 if forming a 501(c)(3) later; state incorporation fees vary). Hours/week: 4–10.
 - **Credential:** None; background check if serving minors.
 - **Income (estimate):** 12 mo $0–$5k; 36 mo $0–$40k (stipend/salary from grants and contracts). *Basis:* Estimate. Small community nonprofits often run on $10k–$150k budgets; founder pay usually comes only after 1–3 years. Primarily an impact path, not a wealth path.
 - **Risk demanded (0–10):** political 3, intellectual 4, financial 1, physical 1, social 7, emotional 6
@@ -449,8 +449,8 @@ Turn Terry's rideshare years plus data skills into a product for the millions of
 
 - **Strengths used:** rideshare experience; data analysis; app-building; long computer hours
 - **Interests served:** solving problems; educating people; automation
-- **Start-up capital:** $0–$300
-- **Hours/week:** 4–10 · **English demand:** low
+- **Start-up capital (max):** $300 · **Hours/week (max):** 10 · **English demand:** low
+- **Constraint notes:** Capital: $0–$300. Hours/week: 4–10.
 - **Credential:** None (avoid giving individualized tax advice unless credentialed; link to B05)
 - **Income (estimate):** 12 mo $0–$4k; 36 mo $5k–$35k. *Basis:* Estimate. Driver-focused creators monetize via affiliates, ads and small subscriptions; 300–1,500 paying members at $5–$10/mo or affiliate equivalents by year 3.
 - **Risk demanded (0–10):** political 3, intellectual 5, financial 1, physical 0, social 5, emotional 5
@@ -480,8 +480,8 @@ Package what Terry learns (credential evaluation, FE exam, US job search, using 
 
 - **Strengths used:** own immigrant-engineer journey; reading and research; teaching and data
 - **Interests served:** educating people; impactful work benefiting many; building business; licensing know-how
-- **Start-up capital:** $0–$500 (video calls, slides, course platform free tier)
-- **Hours/week:** 4–10 · **English demand:** high
+- **Start-up capital (max):** $500 · **Hours/week (max):** 10 · **English demand:** high
+- **Constraint notes:** Capital: $0–$500 (video calls, slides, course platform free tier). Hours/week: 4–10.
 - **Credential:** None; passing the FE and having alumni outcomes is the real credential. English demand is high for B2B sales to institutions; mitigated with a co-founder or partner.
 - **Income (estimate):** 12 mo $0–$6k; 36 mo $10k–$60k. *Basis:* Estimate. Immigrant professional bridge programs are commonly funded by workforce grants; license/contract pricing of a few thousand to ~$15k per organization per year is typical for small curricula. Assumes 2–6 licensees plus cohorts by year 3.
 - **Risk demanded (0–10):** political 3, intellectual 7, financial 2, physical 0, social 7, emotional 6

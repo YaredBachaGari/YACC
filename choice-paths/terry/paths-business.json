@@ -36,10 +36,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$100–$400 (tool trials, domain, a cheap self-hosted n8n server ~$5–$10/mo)",
-      "hours_per_week": "8–15",
+      "startup_capital_usd": 400,
+      "hours_per_week": 15,
       "english_demand": "med",
-      "credential_needed": "None legally; a basic LLC (state fee ~$50–$500) and general liability are advisable once paid."
+      "credential_needed": "None legally; a basic LLC (state fee ~$50–$500) and general liability are advisable once paid.",
+      "notes": "Capital: $100–$400 (tool trials, domain, a cheap self-hosted n8n server ~$5–$10/mo). Hours/week: 8–15."
     },
     "phases": {
       "0-3mo": [
@@ -138,10 +139,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$50–$500 (domain, hosting free tiers, Stripe has no monthly fee, AI coding tool ~$20/mo)",
-      "hours_per_week": "8–15",
+      "startup_capital_usd": 500,
+      "hours_per_week": 15,
       "english_demand": "low",
-      "credential_needed": "None"
+      "credential_needed": "None",
+      "notes": "Capital: $50–$500 (domain, hosting free tiers, Stripe has no monthly fee, AI coding tool ~$20/mo). Hours/week: 8–15."
     },
     "phases": {
       "0-3mo": [
@@ -236,10 +238,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$400–$900 (FE exam fee $175 per NCEES as of 2024–25, verify current; NCEES Credentials Evaluation for a foreign degree ~$350; mic ~$75; FE Reference Handbook is a free PDF)",
-      "hours_per_week": "8–12",
+      "startup_capital_usd": 900,
+      "hours_per_week": 12,
       "english_demand": "med",
-      "credential_needed": "None legally to teach; passing the FE (and, where the state requires, a foreign-degree evaluation) gives credibility."
+      "credential_needed": "None legally to teach; passing the FE (and, where the state requires, a foreign-degree evaluation) gives credibility.",
+      "notes": "Capital: $400–$900 (FE exam fee $175 per NCEES as of 2024–25, verify current; NCEES Credentials Evaluation for a foreign degree ~$350; mic ~$75; FE Reference Handbook is a free PDF). Hours/week: 8–12."
     },
     "phases": {
       "0-3mo": [
@@ -335,10 +338,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$0–$300",
-      "hours_per_week": "6–12",
+      "startup_capital_usd": 300,
+      "hours_per_week": 12,
       "english_demand": "low",
-      "credential_needed": "None"
+      "credential_needed": "None",
+      "notes": "Capital: $0–$300. Hours/week: 6–12."
     },
     "phases": {
       "0-3mo": [
@@ -434,10 +438,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$300–$1,500 (PTIN ~$20/yr, verify current IRS fee; pay-per-return tax software; E&O insurance ~$300–$600/yr; EFIN application is free)",
-      "hours_per_week": "5–10 off-season, 15–20 in Feb–Apr (exceeds 15 h/week for ~10 weeks; reduce rideshare hours that season)",
+      "startup_capital_usd": 1500,
+      "hours_per_week": 20,
       "english_demand": "low",
-      "credential_needed": "IRS PTIN (required for paid preparers); EFIN to e-file; optional IRS Annual Filing Season Program or Enrolled Agent later. Some states (e.g. CA, NY, OR, MD) add preparer registration rules."
+      "credential_needed": "IRS PTIN (required for paid preparers); EFIN to e-file; optional IRS Annual Filing Season Program or Enrolled Agent later. Some states (e.g. CA, NY, OR, MD) add preparer registration rules.",
+      "notes": "Capital: $300–$1,500 (PTIN ~$20/yr, verify current IRS fee; pay-per-return tax software; E&O insurance ~$300–$600/yr; EFIN application is free). Hours/week: 5–10 off-season, 15–20 in Feb–Apr (exceeds 15 h/week for ~10 weeks; reduce rideshare hours that season)."
     },
     "phases": {
       "0-3mo": [
@@ -531,10 +536,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$0–$200 (marketplace connects/bids, optional Power BI Pro)",
-      "hours_per_week": "6–15",
+      "startup_capital_usd": 200,
+      "hours_per_week": 15,
       "english_demand": "med",
-      "credential_needed": "None; free/cheap certificates (Google Data Analytics, Microsoft PL-300 ~$165) help credibility."
+      "credential_needed": "None; free/cheap certificates (Google Data Analytics, Microsoft PL-300 ~$165) help credibility.",
+      "notes": "Capital: $0–$200 (marketplace connects/bids, optional Power BI Pro). Hours/week: 6–15."
     },
     "phases": {
       "0-3mo": [
@@ -630,10 +636,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$1,000–$2,000 (Part 107 knowledge test $175; capable drone ~$600–$1,500; liability insurance ~$50–$80/mo on-demand or annual). Check current FCC rules: since late 2025 new DJI models face US equipment-authorization limits, so verify which drones can be legally bought and used.",
-      "hours_per_week": "6–12",
+      "startup_capital_usd": 2000,
+      "hours_per_week": 12,
       "english_demand": "low",
-      "credential_needed": "FAA Part 107 Remote Pilot Certificate (renew via free online recurrent training every 24 months); register drone with FAA ($5)."
+      "credential_needed": "FAA Part 107 Remote Pilot Certificate (renew via free online recurrent training every 24 months); register drone with FAA ($5).",
+      "notes": "Capital: $1,000–$2,000 (Part 107 knowledge test $175; capable drone ~$600–$1,500; liability insurance ~$50–$80/mo on-demand or annual). Check current FCC rules: since late 2025 new DJI models face US equipment-authorization limits, so verify which drones can be legally bought and used.. Hours/week: 6–12."
     },
     "phases": {
       "0-3mo": [
@@ -727,10 +734,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$300–$1,500 (state-dependent inspector courses, e.g. CA QSP/QSD or programs like CISEC, typically ~$200–$1,000; boots/PPE; general liability insurance)",
-      "hours_per_week": "6–12 (some inspections fall on weekday mornings after storms, needs a flexible job)",
+      "startup_capital_usd": 1500,
+      "hours_per_week": 12,
       "english_demand": "med",
-      "credential_needed": "Depends on state: some require certified inspectors or a QSD/QSP-type credential; preparing SWPPPs in some states requires a PE or certified professional."
+      "credential_needed": "Depends on state: some require certified inspectors or a QSD/QSP-type credential; preparing SWPPPs in some states requires a PE or certified professional.",
+      "notes": "Capital: $300–$1,500 (state-dependent inspector courses, e.g. CA QSP/QSD or programs like CISEC, typically ~$200–$1,000; boots/PPE; general liability insurance). Hours/week: 6–12 (some inspections fall on weekday mornings after storms, needs a flexible job)."
     },
     "phases": {
       "0-3mo": [
@@ -822,10 +830,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$20–$200",
-      "hours_per_week": "4–8",
+      "startup_capital_usd": 200,
+      "hours_per_week": 8,
       "english_demand": "low",
-      "credential_needed": "None"
+      "credential_needed": "None",
+      "notes": "Capital: $20–$200. Hours/week: 4–8."
     },
     "phases": {
       "0-3mo": [
@@ -920,10 +929,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$0–$300",
-      "hours_per_week": "3–6",
+      "startup_capital_usd": 300,
+      "hours_per_week": 6,
       "english_demand": "med",
-      "credential_needed": "None"
+      "credential_needed": "None",
+      "notes": "Capital: $0–$300. Hours/week: 3–6."
     },
     "phases": {
       "0-3mo": [
@@ -1016,10 +1026,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$500–$2,000 for a first micro deal (larger seller-financed deals exceed the $2k limit and push financial risk above tolerance; postpone until the first deal pays back)",
-      "hours_per_week": "4–10",
+      "startup_capital_usd": 2000,
+      "hours_per_week": 10,
       "english_demand": "low",
-      "credential_needed": "None"
+      "credential_needed": "None",
+      "notes": "Capital: $500–$2,000 for a first micro deal (larger seller-financed deals exceed the $2k limit and push financial risk above tolerance; postpone until the first deal pays back). Hours/week: 4–10."
     },
     "phases": {
       "0-3mo": [
@@ -1109,10 +1120,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$300–$1,500 (used furniture, lock, linens, listing fees; Furnished Finder charges landlords a flat annual listing fee, verify current)",
-      "hours_per_week": "1–3 after setup",
+      "startup_capital_usd": 1500,
+      "hours_per_week": 3,
       "english_demand": "low",
-      "credential_needed": "None usually; check city rental registration/STR permits, HOA rules, mortgage occupancy terms and get a landlord/home-sharing insurance endorsement."
+      "credential_needed": "None usually; check city rental registration/STR permits, HOA rules, mortgage occupancy terms and get a landlord/home-sharing insurance endorsement.",
+      "notes": "Capital: $300–$1,500 (used furniture, lock, linens, listing fees; Furnished Finder charges landlords a flat annual listing fee, verify current). Hours/week: 1–3 after setup."
     },
     "phases": {
       "0-3mo": [
@@ -1203,10 +1215,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$0–$600 (Form 1023-EZ IRS fee is $275 if forming a 501(c)(3) later; state incorporation fees vary)",
-      "hours_per_week": "4–10",
+      "startup_capital_usd": 600,
+      "hours_per_week": 10,
       "english_demand": "med",
-      "credential_needed": "None; background check if serving minors."
+      "credential_needed": "None; background check if serving minors.",
+      "notes": "Capital: $0–$600 (Form 1023-EZ IRS fee is $275 if forming a 501(c)(3) later; state incorporation fees vary). Hours/week: 4–10."
     },
     "phases": {
       "0-3mo": [
@@ -1301,10 +1314,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$0–$300",
-      "hours_per_week": "4–10",
+      "startup_capital_usd": 300,
+      "hours_per_week": 10,
       "english_demand": "low",
-      "credential_needed": "None (avoid giving individualized tax advice unless credentialed; link to B05)"
+      "credential_needed": "None (avoid giving individualized tax advice unless credentialed; link to B05)",
+      "notes": "Capital: $0–$300. Hours/week: 4–10."
     },
     "phases": {
       "0-3mo": [
@@ -1399,10 +1413,11 @@
       }
     ],
     "constraints": {
-      "startup_capital_usd": "$0–$500 (video calls, slides, course platform free tier)",
-      "hours_per_week": "4–10",
+      "startup_capital_usd": 500,
+      "hours_per_week": 10,
       "english_demand": "high",
-      "credential_needed": "None; passing the FE and having alumni outcomes is the real credential. English demand is high for B2B sales to institutions; mitigated with a co-founder or partner."
+      "credential_needed": "None; passing the FE and having alumni outcomes is the real credential. English demand is high for B2B sales to institutions; mitigated with a co-founder or partner.",
+      "notes": "Capital: $0–$500 (video calls, slides, course platform free tier). Hours/week: 4–10."
     },
     "phases": {
       "0-3mo": [
